@@ -3,12 +3,11 @@ import { TitleBackground } from './components/TitleBackground';
 import { PeleaEnBucle } from './components/PeleaEnBucle';
 import { Sprite, type Hoja } from './components/Sprite';
 import { Tv } from './components/Tv';
-import { CajaBlanca } from './components/CajaBlanca';
 import { CAJA } from './data/caja_blanca';
 import { DEMO, ENLACES, PAYPAL, PERSONAJES, TEXTOS, type Lang } from './data/textos';
-import { Barra, TECNICO } from './components/Barra';
+import { Barra } from './components/Barra';
 import { Pie } from './components/Pie';
-import type { Ruta } from './sitio/rutas';
+import { rutaPara, type Ruta } from './sitio/rutas';
 
 // La animación de reposo de cada uno, recortada de su hoja del juego (public/rpg/<id>.png).
 const RPG: Record<string, Hoja & { frames: number; fps: number }> = {
@@ -62,24 +61,12 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
       cancelAnimationFrame(cuadro);
     };
   }, []);
-  // Aspectos técnicos: una vista aparte, solo desde su enlace en la barra de arriba (no aparece al recorrer la página).
-  // Empieza cerrada (igual que el HTML pre-renderizado) y se abre en cuanto se lee el ancla.
-  const [tecnico, setTecnico] = useState(false);
+  // Al llegar con un ancla (desde otra página o al cambiar de idioma), a esa sección.
   useEffect(() => {
-    const onHash = () => setTecnico(window.location.hash === `#${TECNICO}`);
-    onHash();
-    window.addEventListener('hashchange', onHash);
-    return () => window.removeEventListener('hashchange', onHash);
-  }, []);
-  // Al entrar, arriba del todo; al salir por un enlace de la barra, a la sección que pide (ya visible otra vez).
-  useEffect(() => {
-    if (tecnico) {
-      window.scrollTo(0, 0);
-      return;
-    }
     const destino = window.location.hash ? document.getElementById(window.location.hash.slice(1)) : null;
     destino?.scrollIntoView();
-  }, [tecnico]);
+  }, []);
+  const biblia = rutaPara({ tipo: 'biblia' }, lang);
   useEffect(() => {
     if (abierta === null) return;
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setAbierta(null);
@@ -93,21 +80,10 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
         <TitleBackground lang={lang} />
       </div>
 
-      <Barra lang={lang} ruta={ruta} activa={tecnico ? null : activa} tecnico={tecnico} />
+      <Barra lang={lang} ruta={ruta} activa={activa} />
 
       <main>
-        {tecnico && (
-          <div className="tecnico">
-            <p className="tecnico-barra">
-              <a className="boton" href="#inicio">
-                ← {CAJA[lang].volver}
-              </a>
-            </p>
-            <CajaBlanca lang={lang} />
-          </div>
-        )}
-        {/* La página. Mientras se ven los aspectos técnicos queda oculta, sin desmontarse (el televisor no se reinicia). */}
-        <div hidden={tecnico}>
+        <div>
         {/* Portada */}
         <section id="inicio" className="hero">
           <img className="hero-logo" src="/marca/logo.webp" alt="PROJECT GENESIS" />
@@ -305,7 +281,7 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
           </Tv>
         </section>
 
-        {/* Aspectos técnicos: en la página, solo un avance con el botón a la vista aparte. */}
+        {/* La Biblia Técnica: en la portada, solo un avance con el botón a su página. */}
         <section className="seccion tecnico-avance">
           <img className="tecnico-emblema" src="/marca/tecnico_emblema.webp" alt="" />
           <p className="cb-ojo">
@@ -313,7 +289,7 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
           </p>
           <h2>{CAJA[lang].avance.titulo}</h2>
           <p className="seccion-texto">{CAJA[lang].avance.texto}</p>
-          <a className="boton" href={`#${TECNICO}`}>
+          <a className="boton" href={biblia}>
             {CAJA[lang].avance.boton} →
           </a>
         </section>
@@ -330,7 +306,7 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
             <a className="boton" href={ENLACES.pagina} target="_blank" rel="noreferrer">
               {t.autor.links.pagina}
             </a>
-            <a className="boton" href={`#${TECNICO}`}>
+            <a className="boton" href={biblia}>
               {CAJA[lang].nav}
             </a>
             <a className="boton" href={ENLACES.linkedin} target="_blank" rel="noreferrer">

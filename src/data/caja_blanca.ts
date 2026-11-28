@@ -1,4 +1,4 @@
-// «Aspectos técnicos» (antes «Caja blanca»): el juego visto por dentro (la demo del Capítulo 1). Las cifras salen de la rama
+// Los textos de la Biblia Técnica que vienen de «Aspectos técnicos» (antes «Caja blanca»): el juego visto por dentro (la demo del Capítulo 1). Las cifras salen de la rama
 // main del repositorio del juego, la de la demo pública 1.4.1 (commit 04388d21), medidas el 28 de noviembre de 2026. El
 // código es real, recortado: src/data/chapters/cap01.json, src/engine/logic.ts, src/engine/batalla.ts y
 // tests/routes.test.ts.
@@ -53,12 +53,9 @@ it('no hay escenas rotas, variables sin declarar ni finales inalcanzables', () =
 };
 
 const es = {
-  nav: 'Aspectos técnicos',
-  titulo: 'Aspectos técnicos: cómo está hecho',
-  volver: 'Volver a la página',
-  avance: { titulo: 'Por dentro', texto: 'Una novela visual y un JRPG por turnos que corren en el navegador, con la historia en datos, el motor en TypeScript y cada ruta comprobada automáticamente.', boton: '¿Quieres conocer más? Aspectos técnicos del proyecto' },
+  nav: 'Biblia Técnica',
+  avance: { titulo: 'Por dentro', texto: 'Una novela visual y un JRPG por turnos que corren en el navegador, con la historia en datos, el motor en TypeScript y cada ruta comprobada automáticamente.', boton: '¿Quieres conocer más? La Biblia Técnica del proyecto' },
   menu: 'Menú',
-  sub: 'Lo que juegas en la demo del Capítulo 1, abierto por dentro. Para quien quiera saber cómo funciona, o conocer a quien lo hizo.',
   cifras: [
     { n: '1.387', d: 'escenas en el Capítulo 1', a: 'el capítulo de la demo' },
     { n: '21', d: 'decisiones y 13 finales en el Capítulo 1', a: 'el capítulo de la demo' },
@@ -169,16 +166,12 @@ const es = {
       rikka: { rol: 'Llega al final', nota: 'Aparece en las últimas escenas del capítulo. Pelea desde el Capítulo 2: su espada y una curación para el grupo.', captura: 'Rikka se presenta' },
     } as Record<string, { rol: string; nota: string; captura: string }>,
   },
-  demo: 'Jugar la demo del Capítulo 1',
 };
 
 const en: typeof es = {
-  nav: 'Technical details',
-  titulo: 'Technical details: how it’s made',
-  volver: 'Back to the page',
-  avance: { titulo: 'Under the hood', texto: 'A visual novel and a turn-based JRPG that run in the browser, with the story in data, the engine in TypeScript and every route checked automatically.', boton: 'Want to know more? The technical details of the project' },
+  nav: 'Technical Bible',
+  avance: { titulo: 'Under the hood', texto: 'A visual novel and a turn-based JRPG that run in the browser, with the story in data, the engine in TypeScript and every route checked automatically.', boton: 'Want to know more? The project’s Technical Bible' },
   menu: 'Menu',
-  sub: 'What you play in the Chapter 1 demo, opened up. For anyone who wants to know how it works, or meet the person who made it.',
   cifras: [
     { n: '1,387', d: 'scenes in Chapter 1', a: 'the demo chapter' },
     { n: '21', d: 'choices and 13 endings in Chapter 1', a: 'the demo chapter' },
@@ -289,7 +282,6 @@ const en: typeof es = {
       rikka: { rol: 'Arrives at the end', nota: 'She shows up in the last scenes of the chapter. She fights from Chapter 2 on: her sword and a heal for the party.', captura: 'Rikka introduces herself' },
     },
   },
-  demo: 'Play the Chapter 1 demo',
 };
 
 export const CAJA: Record<Lang, typeof es> = { es, en };

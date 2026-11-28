@@ -4,31 +4,37 @@ import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent } from 'r
 import { CAJA } from '../data/caja_blanca';
 import { DEMO, TEXTOS, type Lang } from '../data/textos';
 import { guardarIdioma } from '../sitio/idioma';
-import { alterna, inicio, type Ruta } from '../sitio/rutas';
+import { alterna, inicio, rutaPara, type Ruta } from '../sitio/rutas';
 
-// La barra: a la vista, lo principal; en «Más», el resto. En el celular, todo en el menú ☰.
-const NAV_PRINCIPAL = ['proyecto', 'personajes', 'capturas', 'bootcamp', 'rpg'] as const;
-const NAV_MAS = ['boringram', 'caja', 'autor'] as const;
-const NAV_MOVIL = ['proyecto', 'personajes', 'capturas', 'boringram', 'bootcamp', 'rpg', 'caja', 'autor', 'apoyar'] as const;
-
-// El enlace de los aspectos técnicos (antes «Caja blanca»).
-export const TECNICO = 'aspectos-tecnicos';
+// La barra: a la vista, las secciones principales de la portada y, aparte, las otras dimensiones del proyecto (la
+// Biblia Técnica); en «Más», el resto de las secciones. En el celular, todo en el menú ☰, con las dimensiones primero.
+// Cada sección tiene una prioridad: en anchos intermedios las de prioridad 2 y 3 pasan de la barra a «Más» (ver
+// styles.css, «Barra por prioridad»), para que las dimensiones sigan a la vista sin que la barra se desborde.
+const NAV_PRINCIPAL = [
+  { k: 'proyecto', n: 1 },
+  { k: 'personajes', n: 3 },
+  { k: 'capturas', n: 2 },
+  { k: 'bootcamp', n: 1 },
+  { k: 'rpg', n: 2 },
+] as const;
+const NAV_MAS = ['boringram', 'autor'] as const;
+const NAV_MOVIL = ['proyecto', 'personajes', 'capturas', 'boringram', 'bootcamp', 'rpg', 'autor', 'apoyar'] as const;
+const DIMENSIONES = ['biblia'] as const;
 
 interface Props {
   lang: Lang;
   ruta: Ruta;
-  /** Lo que se está viendo: una sección de la portada, o null. */
+  /** Lo que se está viendo: una sección de la portada, una dimensión (`biblia`) o null. */
   activa: string | null;
-  /** La vista de aspectos técnicos abierta (en la portada). */
-  tecnico?: boolean;
 }
 
-export function Barra({ lang, ruta, activa, tecnico = false }: Props) {
+export function Barra({ lang, ruta, activa }: Props) {
   const t = TEXTOS[lang];
   const enPortada = ruta.pagina.tipo === 'inicio';
   // Un ancla de la portada: en la portada, `#k`; en otra página, la portada del mismo idioma con su ancla.
   const ancla = (k: string) => (enPortada ? `#${k}` : `${inicio(lang)}#${k}`);
-  const destino = (k: string) => ancla(k === 'caja' ? TECNICO : k);
+  // Las dimensiones tienen su propia página.
+  const dimension = (k: (typeof DIMENSIONES)[number]) => ({ href: rutaPara({ tipo: k }, lang), texto: CAJA[lang].nav });
 
   const [menu, setMenu] = useState(false);
   // La barra: transparente arriba del todo; al bajar se oscurece y se hace más baja.
@@ -80,11 +86,13 @@ export function Barra({ lang, ruta, activa, tecnico = false }: Props) {
 
   // La línea plateada bajo el enlace de lo que se ve: se desliza de uno a otro.
   const navRef = useRef<HTMLElement>(null);
-  const clave = tecnico ? 'mas' : activa && (NAV_MAS as readonly string[]).includes(activa) ? 'mas' : activa;
+  const clave = activa && (NAV_MAS as readonly string[]).includes(activa) ? 'mas' : activa;
   const [linea, setLinea] = useState<{ left: number; width: number } | null>(null);
   useLayoutEffect(() => {
     const medir = () => {
-      const el = clave ? navRef.current?.querySelector<HTMLElement>(`[data-k="${clave}"]`) : null;
+      let el = clave ? navRef.current?.querySelector<HTMLElement>(`[data-k="${clave}"]`) : null;
+      // Si la sección pasó a «Más» por el ancho, la línea va bajo «Más».
+      if (el && el.offsetParent === null) el = navRef.current?.querySelector<HTMLElement>('[data-k="mas"]') ?? null;
       const nav = navRef.current;
       if (!el || !nav) return setLinea(null);
       const r = el.getBoundingClientRect();
@@ -118,8 +126,8 @@ export function Barra({ lang, ruta, activa, tecnico = false }: Props) {
 
         {/* En la computadora: lo principal a la vista y el resto en «Más». */}
         <nav className="nav-principal" ref={navRef} aria-label={t.nav.mas}>
-          {NAV_PRINCIPAL.map((k) => (
-            <a key={k} data-k={k} href={ancla(k)} className={clave === k ? 'activo' : undefined}>
+          {NAV_PRINCIPAL.map(({ k, n }) => (
+            <a key={k} data-k={k} href={ancla(k)} className={`nav-p${n} ${clave === k ? 'activo' : ''}`}>
               {t.nav[k]}
             </a>
           ))}
@@ -138,19 +146,29 @@ export function Barra({ lang, ruta, activa, tecnico = false }: Props) {
               </svg>
             </button>
             <div className="nav-mas-menu" onClick={() => setMas(false)}>
+              {/* Las secciones que, por el ancho, ya no caben en la barra. */}
+              {NAV_PRINCIPAL.filter((x) => x.n > 1).map(({ k, n }) => (
+                <a key={k} href={ancla(k)} className={`mas-p${n} ${activa === k ? 'activo' : ''}`}>
+                  {t.nav[k]}
+                </a>
+              ))}
               {NAV_MAS.map((k) => (
-                <a key={k} href={destino(k)} className={(k === 'caja' ? tecnico : activa === k) ? 'activo' : undefined}>
-                  {k === 'caja' ? (
-                    <>
-                      <img className="nav-tecnico-icono" src="/marca/tecnico_emblema.webp" alt="" /> {CAJA[lang].nav}
-                    </>
-                  ) : (
-                    t.nav[k]
-                  )}
+                <a key={k} href={ancla(k)} className={activa === k ? 'activo' : undefined}>
+                  {t.nav[k]}
                 </a>
               ))}
             </div>
           </div>
+          {/* Las otras dimensiones del proyecto: siempre a la vista. */}
+          <span className="nav-separador" aria-hidden />
+          {DIMENSIONES.map((k) => {
+            const d = dimension(k);
+            return (
+              <a key={k} data-k={k} href={d.href} className={`nav-dimension ${clave === k ? 'activo' : ''}`} aria-current={activa === k ? 'page' : undefined}>
+                <img className="nav-tecnico-icono" src="/marca/tecnico_emblema.webp" alt="" /> {d.texto}
+              </a>
+            );
+          })}
           {linea && <span className="nav-linea" style={{ transform: `translateX(${linea.left}px)`, width: linea.width }} aria-hidden />}
         </nav>
 
@@ -158,7 +176,7 @@ export function Barra({ lang, ruta, activa, tecnico = false }: Props) {
           <a className={`nav-jugar ${abajo ? 'visible' : ''}`} href={DEMO} target="_blank" rel="noreferrer" tabIndex={abajo ? 0 : -1}>
             ▶ {t.nav.jugar}
           </a>
-          <a className={`nav-apoyar ${!tecnico && activa === 'apoyar' ? 'activo' : ''}`} href={ancla('apoyar')}>
+          <a className={`nav-apoyar ${activa === 'apoyar' ? 'activo' : ''}`} href={ancla('apoyar')}>
             ♥ {t.nav.apoyar}
           </a>
           <a className="nav-idioma" href={alterna(ruta)} hrefLang={otro} lang={otro} onClick={cambiarIdioma}>
@@ -181,9 +199,17 @@ export function Barra({ lang, ruta, activa, tecnico = false }: Props) {
 
         {/* El menú del celular: todo, en una lista. */}
         <nav id="nav-enlaces" className={`nav-movil ${menu ? 'abierto' : ''}`} onClick={() => setMenu(false)} aria-label={CAJA[lang].menu}>
+          {DIMENSIONES.map((k) => {
+            const d = dimension(k);
+            return (
+              <a key={k} href={d.href} className={`nav-movil-dimension ${activa === k ? 'activo' : ''}`} aria-current={activa === k ? 'page' : undefined}>
+                <img className="nav-tecnico-icono" src="/marca/tecnico_emblema.webp" alt="" /> {d.texto}
+              </a>
+            );
+          })}
           {NAV_MOVIL.map((k) => (
-            <a key={k} href={destino(k)} className={(k === 'caja' ? tecnico : !tecnico && activa === k) ? 'activo' : undefined}>
-              {k === 'caja' ? CAJA[lang].nav : t.nav[k]}
+            <a key={k} href={ancla(k)} className={activa === k ? 'activo' : undefined}>
+              {t.nav[k]}
             </a>
           ))}
           <a className="boton boton-principal nav-movil-jugar" href={DEMO} target="_blank" rel="noreferrer">

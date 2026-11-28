@@ -321,7 +321,7 @@ button.tv-rca { padding: 0; border: none; cursor: pointer; }
 .cb-bloque { position: relative; display: grid; gap: 1.4rem; margin-top: clamp(2.5rem, 6vw, 4rem); }
 .cb-dos { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; gap: clamp(1.2rem, 3vw, 2.5rem); }
 .cb-texto { min-width: 0; }
-.cb-texto h3, .cb-subtitulo { margin: 0 0 0.6rem; font: 700 clamp(1.15rem, 3vw, 1.45rem) Montserrat, sans-serif; letter-spacing: 0.02em; text-wrap: balance; }
+.cb-texto h2, .cb-texto h3, .cb-subtitulo { margin: 0 0 0.6rem; font: 700 clamp(1.15rem, 3vw, 1.45rem) Montserrat, sans-serif; letter-spacing: 0.02em; text-wrap: balance; }
 .cb-texto p { margin: 0 0 0.8rem; max-width: 40rem; color: #c9ccd4; }
 .cb-subtitulo { margin-top: clamp(3rem, 7vw, 5rem); }
 .cb-columna { display: grid; gap: 1rem; min-width: 0; }
@@ -401,11 +401,6 @@ button.tv-rca { padding: 0; border: none; cursor: pointer; }
 .cb-movs span { color: var(--tenue); }
 .cb-nota { margin: 0; color: var(--tenue); font-size: 0.88rem; }
 .cb-repo { display: flex; justify-content: center; margin-top: 2.5rem; }
-
-/* Aspectos técnicos: la vista aparte que se abre desde la barra de arriba. */
-.tecnico { padding-top: 1.5rem; }
-.tecnico-barra { max-width: 76rem; margin: 0 auto; padding: 0 1.25rem; }
-.tecnico .seccion { padding-top: 2rem; }
 
 /* Aspectos técnicos en la página: un avance corto con el botón. */
 .tecnico-avance { padding-top: clamp(2rem, 5vw, 3.5rem); padding-bottom: clamp(2rem, 5vw, 3.5rem); }
@@ -525,3 +520,77 @@ button.tv-rca { padding: 0; border: none; cursor: pointer; }
 .pagina { position: relative; z-index: 1; min-height: 70vh; padding-top: 4.5rem; }
 .pagina-cabeza { padding-bottom: 1.5rem; --mono: 'JetBrains Mono', Consolas, monospace; --verde: #3ddc84; }
 .pagina h1 { margin: 0 0 0.8rem; font: 700 clamp(1.8rem, 5vw, 2.8rem) Montserrat, sans-serif; letter-spacing: 0.02em; text-wrap: balance; }
+
+/* ---------- Biblia Técnica ---------- */
+/* Los títulos de los bloques son h2 dentro de un capítulo: sin el degradado grande de las secciones de la portada. */
+.seccion .cb-texto h2 { background: none; color: var(--texto); -webkit-background-clip: border-box; background-clip: border-box; letter-spacing: 0.02em; font-size: clamp(1.15rem, 3vw, 1.45rem); }
+.cb-personaje h3 { margin: 0; color: var(--c); font: 700 1.2rem Montserrat, sans-serif; letter-spacing: 0.05em; }
+
+/* En la barra: un separador y las dimensiones del proyecto, siempre a la vista. */
+.nav-separador { width: 1px; height: 1rem; background: var(--borde); }
+.nav-principal > a.nav-dimension { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--plata); }
+.nav-dimension .nav-tecnico-icono { width: 1.15rem; height: 1.15rem; }
+.nav-movil a.nav-movil-dimension { display: flex; align-items: center; gap: 0.5rem; color: var(--plata); }
+
+.migas ol { display: flex; flex-wrap: wrap; gap: 0.3rem 0.5rem; margin: 0 0 1.5rem; padding: 0; list-style: none; color: var(--tenue); font-size: 0.82rem; }
+.migas li + li::before { content: '›'; margin-right: 0.5rem; color: var(--tenue); }
+.migas a { color: var(--plata); text-decoration: none; }
+.migas a:hover { color: var(--texto); text-decoration: underline; }
+.migas [aria-current] { color: var(--texto); }
+
+.biblia { padding-top: 1.5rem; }
+.biblia-sub { margin: 0 0 1rem; color: var(--plata); font: 600 clamp(0.95rem, 2.4vw, 1.1rem) Montserrat, sans-serif; letter-spacing: 0.04em; }
+.seccion .biblia-h2 { margin: clamp(2.5rem, 6vw, 3.5rem) 0 1rem; font-size: clamp(1.3rem, 3.6vw, 1.8rem); }
+
+.biblia-marca { display: inline-block; padding: 0.15rem 0.6rem; border: 1px solid; border-radius: 999px; font: 600 0.72rem Montserrat, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+.biblia-marca-publicado { border-color: rgba(61, 220, 132, 0.6); background: rgba(61, 220, 132, 0.1); color: #8ff0b8; }
+.biblia-marca-en_desarrollo { border-color: rgba(201, 167, 94, 0.65); background: rgba(201, 167, 94, 0.12); color: #e6c98a; }
+.biblia-marca-planificado { border-color: rgba(214, 218, 226, 0.3); background: rgba(214, 218, 226, 0.05); color: #c2c4cc; }
+
+.biblia-leyenda { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin: 0 0 1.4rem; padding: 0; list-style: none; color: var(--tenue); font-size: 0.85rem; }
+.biblia-leyenda li { display: flex; align-items: center; gap: 0.5rem; }
+
+.biblia-capitulos { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0.9rem; margin: 0; padding: 0; list-style: none; }
+.biblia-cap-enlace { display: flex; flex-direction: column; gap: 0.45rem; height: 100%; padding: 1rem 1.1rem; border: 1px solid var(--borde); border-radius: 0.8rem; background: var(--caja); color: inherit; text-decoration: none; backdrop-filter: blur(6px); transition: border-color 0.2s, transform 0.2s; }
+a.biblia-cap-enlace:hover, a.biblia-cap-enlace:focus-visible { border-color: var(--plata); transform: translateY(-2px); }
+.biblia-cap-planificado .biblia-cap-enlace { border-style: dashed; background: rgba(14, 14, 18, 0.45); }
+.biblia-cap-enlace h3 { margin: 0; font: 700 1.05rem Montserrat, sans-serif; letter-spacing: 0.02em; }
+.biblia-cap-enlace p { flex: 1; margin: 0; color: #c9ccd4; font-size: 0.9rem; line-height: 1.5; }
+.biblia-cap-n { margin: 0; color: var(--oro, #c9a75e); font: 400 0.75rem var(--mono); letter-spacing: 0.06em; text-transform: uppercase; }
+.biblia-cap-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.8rem; margin: 0; }
+.biblia-cap-pie small { color: var(--tenue); font-size: 0.78rem; }
+
+.biblia-grid { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; align-items: start; gap: clamp(1.5rem, 4vw, 3rem); }
+.biblia-articulo { min-width: 0; }
+.biblia-articulo .pagina-cabeza { padding-bottom: 0; }
+.biblia-lateral { position: sticky; top: 5rem; padding: 1rem; border: 1px solid var(--borde); border-radius: 0.8rem; background: var(--caja); backdrop-filter: blur(6px); }
+.seccion .biblia-lateral h2 { margin: 0 0 0.6rem; background: none; color: var(--texto); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.biblia-lateral h2 a { color: inherit; text-decoration: none; }
+.biblia-lateral ol { display: grid; gap: 0.15rem; margin: 0; padding: 0; list-style: none; font-size: 0.82rem; }
+.biblia-lateral li > a, .biblia-lateral-plan { display: block; padding: 0.3rem 0.45rem; border-radius: 0.4rem; color: var(--plata); text-decoration: none; }
+.biblia-lateral li > a:hover { background: rgba(214, 218, 226, 0.07); color: var(--texto); }
+.biblia-lateral li.actual > a { background: rgba(214, 218, 226, 0.1); color: var(--texto); font-weight: 600; }
+.biblia-lateral span > span, .biblia-lateral a > span { display: inline-block; min-width: 1.3rem; color: var(--tenue); font-family: var(--mono); }
+.biblia-lateral-plan { color: #a4a6b0; }
+.biblia-lateral-plan small { color: #8d8f99; }
+.biblia-pasos { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem; margin-top: clamp(2.5rem, 6vw, 4rem); }
+.biblia-pasos .boton { max-width: 100%; white-space: normal; text-align: center; }
+.biblia-estados { display: grid; gap: 0.6rem; margin: 0.6rem 0 0; }
+.biblia-estados div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); align-items: center; gap: 0.8rem; }
+.biblia-estados dd { margin: 0; color: #c9ccd4; }
+@media (max-width: 1000px) {
+  .biblia-grid { grid-template-columns: 1fr; }
+  .biblia-lateral { position: static; }
+}
+@media (max-width: 520px) { .biblia-estados div { grid-template-columns: 1fr; gap: 0.3rem; } }
+
+/* Barra por prioridad: en anchos intermedios, las secciones de prioridad 2 y 3 pasan de la barra a «Más». */
+.nav-mas-menu .mas-p2, .nav-mas-menu .mas-p3 { display: none; }
+@media (max-width: 1280px) {
+  .nav-principal > .nav-p2 { display: none; }
+  .nav-mas-menu .mas-p2 { display: flex; }
+}
+@media (max-width: 1100px) {
+  .nav-principal > .nav-p3 { display: none; }
+  .nav-mas-menu .mas-p3 { display: flex; }
+}

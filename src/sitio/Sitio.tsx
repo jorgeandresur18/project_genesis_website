@@ -4,6 +4,8 @@ import { App } from '../App';
 import { metaDe } from './cabeza';
 import type { Ruta } from './rutas';
 import { NoEncontrada } from '../paginas/NoEncontrada';
+import { BibliaIndice } from '../paginas/biblia/BibliaIndice';
+import { BibliaCapitulo } from '../paginas/biblia/BibliaCapitulo';
 
 export function Sitio({ ruta }: { ruta: Ruta }) {
   // En el navegador (también en `npm run dev`, sin pre-renderizado) el título y el idioma del documento siguen a la página.
@@ -15,6 +17,10 @@ export function Sitio({ ruta }: { ruta: Ruta }) {
   switch (ruta.pagina.tipo) {
     case 'inicio':
       return <App lang={ruta.lang} ruta={ruta} />;
+    case 'biblia':
+      return <BibliaIndice ruta={ruta} />;
+    case 'capitulo':
+      return <BibliaCapitulo ruta={ruta} id={ruta.pagina.id} />;
     default:
       return <NoEncontrada ruta={ruta} />;
   }

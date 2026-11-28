@@ -1,8 +1,9 @@
-// «Aspectos técnicos» (antes «Caja blanca»): cómo está hecho el juego, con diagramas, código real y los personajes por dentro (la demo del
-// Capítulo 1). Los textos y las cifras están en src/data/caja_blanca.ts.
+// Los bloques de la Biblia Técnica que vienen de «Aspectos técnicos» (antes «Caja blanca»): diagramas, código real y los
+// personajes por dentro. Cada capítulo arma su página con los bloques que le tocan (src/paginas/biblia/contenido.tsx).
+// Los textos y las cifras están en src/data/caja_blanca.ts.
 import { type CSSProperties, type ReactNode } from 'react';
-import { CAJA, CODIGO, FICHAS } from '../data/caja_blanca';
-import { DEMO, PERSONAJES, type Lang } from '../data/textos';
+import { CAJA, CODIGO, FICHAS } from '../../data/caja_blanca';
+import { PERSONAJES, type Lang } from '../../data/textos';
 
 type T = (typeof CAJA)['es'];
 
@@ -299,7 +300,7 @@ function Personajes({ t, lang }: { t: T['personajes']; lang: Lang }) {
               <header>
                 <img src={`/sprites/${f.id}.webp`} alt="" loading="lazy" />
                 <div>
-                  <h4>{p.nombre}</h4>
+                  <h3>{p.nombre}</h3>
                   <small>{ficha.rol}</small>
                 </div>
               </header>
@@ -336,19 +337,25 @@ function Personajes({ t, lang }: { t: T['personajes']; lang: Lang }) {
   );
 }
 
-// ---------- La sección ----------
-export function CajaBlanca({ lang }: { lang: Lang }) {
-  const t = CAJA[lang];
-  const b = t.bloques;
-  return (
-    <section id="caja" className="seccion caja">
-      <img className="tecnico-emblema" src="/marca/tecnico_emblema.webp" alt="" />
-      <p className="cb-ojo">
-        <span>$</span> npm run dev
-      </p>
-      <h2>{t.titulo}</h2>
-      <p className="seccion-texto">{t.sub}</p>
+// ---------- Los bloques, listos para un capítulo ----------
+// Cada bloque abre con un h2 (el h1 es el título del capítulo).
 
+function Texto({ t, p }: { t: string; p: readonly string[] }) {
+  return (
+    <>
+      <h2>{t}</h2>
+      {p.map((x) => (
+        <p key={x}>{x}</p>
+      ))}
+    </>
+  );
+}
+
+/** Las cifras verificadas, con su alcance y la nota de corte (fase 2a). */
+export function Cifras({ lang }: { lang: Lang }) {
+  const t = CAJA[lang];
+  return (
+    <>
       <dl className="cb-cifras">
         {t.cifras.map((c) => (
           <div key={c.d}>
@@ -359,98 +366,113 @@ export function CajaBlanca({ lang }: { lang: Lang }) {
         ))}
       </dl>
       <p className="cb-corte">{t.corte}</p>
-
-      <div className="cb-bloque">
-        <div className="cb-texto">
-          <h3>{b.arquitectura.t}</h3>
-          {b.arquitectura.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-        </div>
-        <Arquitectura d={b.arquitectura.diagrama} />
-      </div>
-
-      <div className="cb-bloque cb-dos">
-        <div className="cb-texto">
-          <h3>{b.escena.t}</h3>
-          {b.escena.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <img className="cb-mini" src="/capturas/caja/heladeria.jpg" alt="" loading="lazy" />
-        </div>
-        <Codigo codigo={CODIGO.escena} archivo={b.escena.pie} />
-      </div>
-
-      <div className="cb-bloque cb-dos">
-        <div className="cb-texto">
-          <h3>{b.flujo.t}</h3>
-          {b.flujo.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <Pasos pasos={b.flujo.pasos} />
-        </div>
-        <Codigo codigo={CODIGO.eleccion} archivo={b.flujo.pie} />
-      </div>
-
-      <div className="cb-bloque cb-mapa-bloque">
-        <div className="cb-texto">
-          <h3>{b.mapa.t}</h3>
-          {b.mapa.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-        </div>
-        <Mapa m={b.mapa} />
-      </div>
-
-      <div className="cb-bloque cb-dos">
-        <div className="cb-texto">
-          <h3>{b.rpg.t}</h3>
-          {b.rpg.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <Ciclo pasos={b.rpg.ciclo} />
-        </div>
-        <div className="cb-columna">
-          <Codigo codigo={CODIGO.dano} archivo={b.rpg.pie} />
-          <img className="cb-mini" src="/capturas/caja/hangar.jpg" alt="" loading="lazy" />
-        </div>
-      </div>
-
-      <div className="cb-bloque cb-dos">
-        <div className="cb-texto">
-          <h3>{b.calidad.t}</h3>
-          {b.calidad.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <Pasos pasos={b.calidad.pasos} clase="cb-pasos-verde" />
-        </div>
-        <Codigo codigo={CODIGO.rutas} archivo={b.calidad.pie} />
-      </div>
-
-      <div className="cb-bloque cb-dos">
-        <div className="cb-texto">
-          <h3>{b.herramientas.t}</h3>
-          {b.herramientas.p.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-          <Pasos pasos={b.herramientas.arte} />
-        </div>
-        <figure className="cb-captura">
-          <img src="/capturas/caja/editor.jpg" alt={b.herramientas.editor} loading="lazy" />
-          <figcaption>{b.herramientas.editor}</figcaption>
-        </figure>
-      </div>
-
-      <h3 className="cb-subtitulo">{t.personajes.t}</h3>
-      <p className="seccion-texto">{t.personajes.p}</p>
-      <Personajes t={t.personajes} lang={lang} />
-
-      <div className="cb-repo">
-        <a className="boton" href={DEMO} target="_blank" rel="noreferrer">
-          {t.demo}
-        </a>
-      </div>
-    </section>
+    </>
   );
 }
 
+export function BloqueArquitectura({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.arquitectura;
+  return (
+    <div className="cb-bloque">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+      </div>
+      <Arquitectura d={b.diagrama} />
+    </div>
+  );
+}
+
+export function BloqueEscena({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.escena;
+  return (
+    <div className="cb-bloque cb-dos">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+        <img className="cb-mini" src="/capturas/caja/heladeria.jpg" alt="" loading="lazy" />
+      </div>
+      <Codigo codigo={CODIGO.escena} archivo={b.pie} />
+    </div>
+  );
+}
+
+export function BloqueFlujo({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.flujo;
+  return (
+    <div className="cb-bloque cb-dos">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+        <Pasos pasos={b.pasos} />
+      </div>
+      <Codigo codigo={CODIGO.eleccion} archivo={b.pie} />
+    </div>
+  );
+}
+
+export function BloqueMapa({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.mapa;
+  return (
+    <div className="cb-bloque cb-mapa-bloque">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+      </div>
+      <Mapa m={b} />
+    </div>
+  );
+}
+
+export function BloqueRpg({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.rpg;
+  return (
+    <div className="cb-bloque cb-dos">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+        <Ciclo pasos={b.ciclo} />
+      </div>
+      <div className="cb-columna">
+        <Codigo codigo={CODIGO.dano} archivo={b.pie} />
+        <img className="cb-mini" src="/capturas/caja/hangar.jpg" alt="" loading="lazy" />
+      </div>
+    </div>
+  );
+}
+
+export function BloqueCalidad({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.calidad;
+  return (
+    <div className="cb-bloque cb-dos">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+        <Pasos pasos={b.pasos} clase="cb-pasos-verde" />
+      </div>
+      <Codigo codigo={CODIGO.rutas} archivo={b.pie} />
+    </div>
+  );
+}
+
+export function BloqueHerramientas({ lang }: { lang: Lang }) {
+  const b = CAJA[lang].bloques.herramientas;
+  return (
+    <div className="cb-bloque cb-dos">
+      <div className="cb-texto">
+        <Texto t={b.t} p={b.p} />
+        <Pasos pasos={b.arte} />
+      </div>
+      <figure className="cb-captura">
+        <img src="/capturas/caja/editor.jpg" alt={b.editor} loading="lazy" />
+        <figcaption>{b.editor}</figcaption>
+      </figure>
+    </div>
+  );
+}
+
+export function BloquePersonajes({ lang }: { lang: Lang }) {
+  const t = CAJA[lang].personajes;
+  return (
+    <div className="cb-bloque">
+      <div className="cb-texto">
+        <Texto t={t.t} p={[t.p]} />
+      </div>
+      <Personajes t={t} lang={lang} />
+    </div>
+  );
+}
