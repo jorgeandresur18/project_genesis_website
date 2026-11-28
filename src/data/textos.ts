@@ -5,7 +5,6 @@ export const DEMO = 'https://project-genesis-yeah.vercel.app/';
 export const PAYPAL = 'https://paypal.me/jorgeandresur';
 export const ENLACES = {
   pagina: 'https://jorge-urgiles-ruiz.vercel.app/',
-  github: 'https://github.com/jorgeandresur18/project_genesis',
   linkedin: 'https://www.linkedin.com/in/jorge-andres-urgiles-ruiz/',
 };
 
@@ -24,7 +23,7 @@ const es = {
       'Un programador quemado se queda dormido frente a la computadora y despierta dentro del videojuego que una inteligencia artificial terminó por él. Lo que viene después no es un isekai. O sí, pero de los que pasan factura.',
     jugar: 'Jugar la demo del Capítulo 1',
     conocer: 'Conocer el proyecto',
-    gratis: 'Gratis, en el navegador, en español e inglés.',
+    gratis: 'Gratis, en el navegador, en español e inglés. Versión 1.4.1.',
   },
   aviso18: {
     chip: 'Juego para mayores de 18 años',
@@ -75,6 +74,7 @@ const es = {
     texto: [
       'Un extra dentro del juego: una parodia de los bootcamps de programación. Entras sin saber nada y sales como «desarrollador explotado, con sobrepeso y propenso a diabetes tipo 2».',
       'Jair es el instructor y enseña Coffee, el lenguaje de GENESIS (un JavaScript con otro nombre). Cada clase tiene una charla en el aula, un ejercicio en el IDE, con huecos que llenar y una terminal que se burla de ti, y estrellas según cuántas veces no compiló. Los ejercicios son de verdad: lo que aprendes sirve fuera del juego.',
+      'Desde la versión 1.4.1, el IDE de las clases, CoffeeIDE, recuerda tu avance dentro de cada clase, reacciona según si tu código compiló o no, se maneja con el teclado, reduce el movimiento si lo pides y tiene seis temas visuales, algunos en broma.',
       'Rikka explica con metáforas de su reino, Nikki pone el humor negro y la crítica laboral, y Cami… Cami no se calla. GENESIS tiene su botón en el IDE, pero se quedó sin tokens haciendo este bootcamp.',
       'Cada nivel se abre al terminar el capítulo de la historia que le toca y acaba con un diploma con tu nombre, sin validez académica, legal ni emocional, que puedes descargar y compartir.',
     ],
@@ -107,7 +107,7 @@ const es = {
       'Lo artístico: una voz antes que una estética. Humor negro que incomoda en vez de premiar, el contraste entre una fantasía brillante y una vida real sudada, y los juegos y la música de los 80, los 90 y los 2000 como forma de hablar de la soledad.',
       'Lo filosófico: una pregunta de fondo. ¿Qué le debe un creador a lo que creó? Una vida en bucle, como la de Sísifo; criaturas que descubren que su dios es solo un hombre; y la libertad que se teme justo cuando por fin se tiene.',
     ],
-    links: { pagina: 'Mi página', github: 'El juego en GitHub', linkedin: 'LinkedIn' },
+    links: { pagina: 'Mi página', linkedin: 'LinkedIn' },
   },
   apoyar: {
     titulo: 'Apoya el proyecto',
@@ -132,7 +132,7 @@ const en: typeof es = {
       "A burned-out programmer falls asleep at his computer and wakes up inside the video game an artificial intelligence finished for him. What comes next isn't an isekai. Or it is, but the kind that sends you the bill.",
     jugar: 'Play the Chapter 1 demo',
     conocer: 'About the project',
-    gratis: 'Free, in your browser, in Spanish and English.',
+    gratis: 'Free, in your browser, in Spanish and English. Version 1.4.1.',
   },
   aviso18: {
     chip: 'A game for ages 18 and up',
@@ -183,6 +183,7 @@ const en: typeof es = {
     texto: [
       "An extra inside the game: a parody of coding bootcamps. You go in knowing nothing and come out as an “overworked developer, overweight and prone to type 2 diabetes.”",
       "Jair is the instructor and teaches Coffee, the language of GENESIS (JavaScript under another name). Every class has a talk in the classroom, an exercise in the IDE, with blanks to fill and a terminal that makes fun of you, and stars based on how many times it didn't compile. The exercises are real: what you learn works outside the game.",
+      'Since version 1.4.1, the classes’ IDE, CoffeeIDE, remembers your progress within each class, reacts to whether your code compiled or not, works with the keyboard, reduces motion if you ask it to and has six visual themes, some of them a joke.',
       "Rikka explains with metaphors from her kingdom, Nikki brings the dark humor and the jabs at work life, and Cami… Cami won't shut up. GENESIS has its own button in the IDE, but it ran out of tokens making this bootcamp.",
       'Each level unlocks when you finish its chapter of the story and ends with a diploma with your name on it, with no academic, legal or emotional value, that you can download and share.',
     ],
@@ -215,7 +216,7 @@ const en: typeof es = {
       'The artistic side: a voice before a style. Dark humor that makes you uncomfortable instead of rewarding you, the contrast between a shiny fantasy and a sweaty real life, and the games and music of the 80s, 90s and 2000s as a way of talking about loneliness.',
       'The philosophical side: one question underneath it all. What does a creator owe to what they created? A life on loop, like Sisyphus; creatures who find out their god is just a man; and the freedom you fear right when you finally have it.',
     ],
-    links: { pagina: 'My website', github: 'The game on GitHub', linkedin: 'LinkedIn' },
+    links: { pagina: 'My website', linkedin: 'LinkedIn' },
   },
   apoyar: {
     titulo: 'Support the project',

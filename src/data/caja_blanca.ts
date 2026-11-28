@@ -1,6 +1,7 @@
-// «Aspectos técnicos» (antes «Caja blanca»): el juego visto por dentro (la demo del Capítulo 1). Las cifras salen del repositorio del juego
-// (6 de noviembre de 2026) y el código es real, recortado: src/data/chapters/cap01.json, src/engine/logic.ts,
-// src/engine/batalla.ts y tests/routes.test.ts.
+// «Aspectos técnicos» (antes «Caja blanca»): el juego visto por dentro (la demo del Capítulo 1). Las cifras salen de la rama
+// main del repositorio del juego, la de la demo pública 1.4.1 (commit 04388d21), medidas el 28 de noviembre de 2026. El
+// código es real, recortado: src/data/chapters/cap01.json, src/engine/logic.ts, src/engine/batalla.ts y
+// tests/routes.test.ts.
 import type { Lang } from './textos';
 
 export const CODIGO = {
@@ -30,11 +31,12 @@ export function applyChoice(choice: Choice, vars: Vars): Vars {
   return out;
 }`,
   dano: `// Daño: el ataque contra la defensa, con un poco de azar y a veces un crítico.
+// criticoExtra: la probabilidad de crítico que suma lo que lleva puesto el atacante.
 export function dano(atacante: Luchador, defensor: Luchador, poder: number,
-                     azar: () => number = Math.random) {
+                     azar: () => number = Math.random, criticoExtra = 0) {
   const base = ((atacante.atq + atacante.extra) * poder) / 10
              - (defensor.def + defensor.extraDef) / 2;
-  const critico = azar() < 0.08 + esenciaDe(atacante, 'punteria');
+  const critico = azar() < 0.08 + criticoExtra + esenciaDe(atacante, 'punteria');
   // Quemado: pega a la mitad.
   const n = Math.max(1, Math.round(base * (0.9 + azar() * 0.2)
           * (critico ? 1.5 : 1) * (atacante.quemado > 0 ? 0.5 : 1)));
@@ -58,13 +60,14 @@ const es = {
   menu: 'Menú',
   sub: 'Lo que juegas en la demo del Capítulo 1, abierto por dentro. Para quien quiera saber cómo funciona, o conocer a quien lo hizo.',
   cifras: [
-    { n: '1.390', d: 'escenas en el Capítulo 1' },
-    { n: '21', d: 'decisiones y 13 finales en el Capítulo 1' },
-    { n: '55.089', d: 'estados que recorre la prueba de rutas' },
-    { n: '+300', d: 'pruebas automáticas' },
-    { n: '24.700', d: 'líneas de TypeScript' },
-    { n: '556', d: 'commits desde el 25 de octubre de 2026' },
+    { n: '1.387', d: 'escenas en el Capítulo 1', a: 'el capítulo de la demo' },
+    { n: '21', d: 'decisiones y 13 finales en el Capítulo 1', a: 'el capítulo de la demo' },
+    { n: '57.056', d: 'estados que recorre la prueba de rutas', a: 'todos los capítulos escritos, publicados o no' },
+    { n: '1.383', d: 'pruebas unitarias aprobadas de 1.384', a: '1 omitida y 0 fallidas (Vitest)' },
+    { n: '29.913', d: 'líneas de TypeScript', a: 'en src/, con comentarios y líneas en blanco' },
+    { n: '761', d: 'commits desde el 25 de octubre de 2026', a: 'en la rama publicada' },
   ],
+  corte: 'Cifras al 28 de noviembre de 2026, medidas sobre la versión publicada de la demo (1.4.1, rama main del juego). Las pruebas unitarias se ejecutaron sobre esa misma versión; las de navegador (Playwright) no se volvieron a ejecutar para esta actualización.',
   bloques: {
     arquitectura: {
       t: 'La historia vive en datos; el motor, en código',
@@ -166,7 +169,7 @@ const es = {
       rikka: { rol: 'Llega al final', nota: 'Aparece en las últimas escenas del capítulo. Pelea desde el Capítulo 2: su espada y una curación para el grupo.', captura: 'Rikka se presenta' },
     } as Record<string, { rol: string; nota: string; captura: string }>,
   },
-  repo: 'Ver el código en GitHub',
+  demo: 'Jugar la demo del Capítulo 1',
 };
 
 const en: typeof es = {
@@ -177,13 +180,14 @@ const en: typeof es = {
   menu: 'Menu',
   sub: 'What you play in the Chapter 1 demo, opened up. For anyone who wants to know how it works, or meet the person who made it.',
   cifras: [
-    { n: '1,390', d: 'scenes in Chapter 1' },
-    { n: '21', d: 'choices and 13 endings in Chapter 1' },
-    { n: '55,089', d: 'states walked by the route test' },
-    { n: '300+', d: 'automated tests' },
-    { n: '24,700', d: 'lines of TypeScript' },
-    { n: '556', d: 'commits since October 25, 2026' },
+    { n: '1,387', d: 'scenes in Chapter 1', a: 'the demo chapter' },
+    { n: '21', d: 'choices and 13 endings in Chapter 1', a: 'the demo chapter' },
+    { n: '57,056', d: 'states walked by the route test', a: 'every chapter written, released or not' },
+    { n: '1,383', d: 'unit tests passed out of 1,384', a: '1 skipped and 0 failed (Vitest)' },
+    { n: '29,913', d: 'lines of TypeScript', a: 'in src/, comments and blank lines included' },
+    { n: '761', d: 'commits since October 25, 2026', a: 'on the released branch' },
   ],
+  corte: 'Figures as of November 28, 2026, measured on the released version of the demo (1.4.1, the game’s main branch). The unit tests were run on that same version; the browser tests (Playwright) were not run again for this update.',
   bloques: {
     arquitectura: {
       t: 'The story lives in data; the engine, in code',
@@ -285,7 +289,7 @@ const en: typeof es = {
       rikka: { rol: 'Arrives at the end', nota: 'She shows up in the last scenes of the chapter. She fights from Chapter 2 on: her sword and a heal for the party.', captura: 'Rikka introduces herself' },
     },
   },
-  repo: 'See the code on GitHub',
+  demo: 'Play the Chapter 1 demo',
 };
 
 export const CAJA: Record<Lang, typeof es> = { es, en };

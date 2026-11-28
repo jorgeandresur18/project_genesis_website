@@ -315,6 +315,8 @@ button.tv-rca { padding: 0; border: none; cursor: pointer; }
 .cb-cifras div { padding: 0.9rem 1rem; border: 1px solid var(--borde); border-radius: 0.7rem; background: var(--caja); backdrop-filter: blur(6px); }
 .cb-cifras dt { font: 700 1.6rem Montserrat, sans-serif; font-variant-numeric: tabular-nums; color: var(--texto); }
 .cb-cifras dd { margin: 0.1rem 0 0; color: var(--tenue); font-size: 0.85rem; line-height: 1.4; }
+.cb-cifras .cb-cifra-alcance { margin-top: 0.25rem; font-size: 0.75rem; }
+.cb-corte { margin: 0.8rem 0 0; max-width: 52rem; color: var(--tenue); font-size: 0.78rem; line-height: 1.5; }
 
 .cb-bloque { position: relative; display: grid; gap: 1.4rem; margin-top: clamp(2.5rem, 6vw, 4rem); }
 .cb-dos { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; gap: clamp(1.2rem, 3vw, 2.5rem); }

@@ -1,7 +1,8 @@
 # PROJECT GENESIS — sitio web
 
 La página de presentación de **PROJECT GENESIS**, una novela visual con peleas por turnos (+18).
-El juego: https://project-genesis-yeah.vercel.app/ · Repositorio del juego: https://github.com/jorgeandresur18/project_genesis
+El juego: https://project-genesis-yeah.vercel.app/ (el código del juego está en un repositorio privado; la website solo
+muestra fragmentos recortados en «Aspectos técnicos»).
 
 Hecha con React + Vite + TypeScript, en español e inglés (según el navegador, con un botón para cambiar).
 
@@ -12,6 +13,8 @@ Hecha con React + Vite + TypeScript, en español e inglés (según el navegador,
 - **Capturas:** del juego; en el celular, un carrusel con capturas tomadas en un celular.
 - **Bootcamp Genesis:** de qué va el extra para aprender a programar, sus cinco niveles con su color de dificultad, el aviso de los chistes subidos de tono y capturas de las clases, el IDE y GENESIS sin tokens.
 - **El RPG:** una pelea en bucle (Jair contra Nikki en el bar) dentro del televisor del modo Retro CRT, con POWER y CH que funcionan.
+- **Aspectos técnicos** (`#aspectos-tecnicos`): cómo está hecho el juego, con cifras de la versión publicada (con fecha
+  de corte y alcance), diagramas y fragmentos de código.
 - **El autor** y **Apoyar:** Nikki con su globo, como en el easter egg del juego, y el botón de PayPal.
 
 El fondo es el mismo del menú de inicio del juego (`src/components/TitleBackground.tsx`).

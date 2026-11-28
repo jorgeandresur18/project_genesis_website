@@ -487,8 +487,8 @@ export function App() {
             <a className="boton" href={ENLACES.pagina} target="_blank" rel="noreferrer">
               {t.autor.links.pagina}
             </a>
-            <a className="boton" href={ENLACES.github} target="_blank" rel="noreferrer">
-              {t.autor.links.github}
+            <a className="boton" href={`#${TECNICO}`}>
+              {CAJA[lang].nav}
             </a>
             <a className="boton" href={ENLACES.linkedin} target="_blank" rel="noreferrer">
               {t.autor.links.linkedin}

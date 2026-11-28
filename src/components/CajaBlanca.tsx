@@ -2,7 +2,7 @@
 // Capítulo 1). Los textos y las cifras están en src/data/caja_blanca.ts.
 import { type CSSProperties, type ReactNode } from 'react';
 import { CAJA, CODIGO, FICHAS } from '../data/caja_blanca';
-import { ENLACES, PERSONAJES, type Lang } from '../data/textos';
+import { DEMO, PERSONAJES, type Lang } from '../data/textos';
 
 type T = (typeof CAJA)['es'];
 
@@ -354,9 +354,11 @@ export function CajaBlanca({ lang }: { lang: Lang }) {
           <div key={c.d}>
             <dt>{c.n}</dt>
             <dd>{c.d}</dd>
+            <dd className="cb-cifra-alcance">{c.a}</dd>
           </div>
         ))}
       </dl>
+      <p className="cb-corte">{t.corte}</p>
 
       <div className="cb-bloque">
         <div className="cb-texto">
@@ -444,8 +446,8 @@ export function CajaBlanca({ lang }: { lang: Lang }) {
       <Personajes t={t.personajes} lang={lang} />
 
       <div className="cb-repo">
-        <a className="boton" href={ENLACES.github} target="_blank" rel="noreferrer">
-          {t.repo}
+        <a className="boton" href={DEMO} target="_blank" rel="noreferrer">
+          {t.demo}
         </a>
       </div>
     </section>
