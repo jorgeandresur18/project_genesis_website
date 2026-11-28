@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import { Sitio } from './sitio/Sitio';
 import { redireccionInicial } from './sitio/idioma';
+import { cargarPagina } from './sitio/perezosas';
 import { rutaDe, rutaPara } from './sitio/rutas';
 import './sitio/registro';
 import './styles.css';
@@ -13,6 +14,11 @@ const destino = redireccionInicial(ruta, window.location.hash, (lang) => rutaPar
 if (destino) {
   window.location.replace(destino);
 } else {
+  // Las páginas que se descargan aparte (Conoce más) se cargan antes de montar, para hidratar lo mismo que se generó.
+  void cargarPagina(ruta.pagina.tipo).then(montar);
+}
+
+function montar() {
   const raiz = document.getElementById('root')!;
   const app = (
     <StrictMode>

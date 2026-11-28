@@ -16,7 +16,7 @@ export const PERSONAJES = [
 ] as const;
 
 const es = {
-  nav: { proyecto: 'El proyecto', personajes: 'Personajes', capturas: 'Capturas', boringram: 'Boringram', bootcamp: 'Bootcamp', rpg: 'El RPG', autor: 'El autor', apoyar: 'Apoyar', mas: 'Más', jugar: 'Jugar demo' },
+  nav: { proyecto: 'El proyecto', personajes: 'Personajes', capturas: 'Capturas', boringram: 'Boringram', bootcamp: 'Bootcamp', rpg: 'El RPG', autor: 'El autor', apoyar: 'Apoyar', mas: 'Más', jugar: 'Jugar demo', conoce: 'Conoce más' },
   hero: {
     generos: 'Novela visual · JRPG · Comedia negra',
     tagline:
@@ -125,7 +125,7 @@ const es = {
 };
 
 const en: typeof es = {
-  nav: { proyecto: 'The project', personajes: 'Characters', capturas: 'Screenshots', boringram: 'Boringram', bootcamp: 'Bootcamp', rpg: 'The RPG', autor: 'The author', apoyar: 'Support', mas: 'More', jugar: 'Play demo' },
+  nav: { proyecto: 'The project', personajes: 'Characters', capturas: 'Screenshots', boringram: 'Boringram', bootcamp: 'Bootcamp', rpg: 'The RPG', autor: 'The author', apoyar: 'Support', mas: 'More', jugar: 'Play demo', conoce: 'About' },
   hero: {
     generos: 'Visual novel · JRPG · Dark comedy',
     tagline:

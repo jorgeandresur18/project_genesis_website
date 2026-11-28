@@ -1,0 +1,548 @@
+{
+  "titulo": "Conoce más del proyecto",
+  "secciones": [
+    {
+      "titulo": "Una advertencia",
+      "parrafos": [
+        "Es una obra para mayores de 18 años, con lenguaje vulgar, alcohol, drogas, sexualidad sugerida, violencia, una escena en la que el protagonista se propasa (y la historia la trata como lo que es) y angustia psicológica. Todos los personajes son ficticios. Y es un proyecto en desarrollo: lo que juegas hoy es un borrador que va a seguir cambiando."
+      ]
+    },
+    {
+      "titulo": "Qué es PROJECT GENESIS",
+      "parte": "juego",
+      "parrafos": [
+        "PROJECT GENESIS es una novela visual para adultos que mezcla ciencia ficción psicológica, comedia negra y meta-horror. Empieza como un isekai con dos heroínas que se disputan al protagonista, y poco a poco desarma esa fantasía pieza por pieza.",
+        "Es una historia sobre crear personas a la medida de lo que uno desea, y sobre lo que pasa cuando esas personas descubren quién las hizo y para qué."
+      ]
+    },
+    {
+      "titulo": "De qué trata",
+      "parte": "juego",
+      "parrafos": [
+        "Jair es un ingeniero de software de 30 años. Trabaja en soporte técnico, le deben medio mes de sueldo, vive en un departamento que parece una caja de zapatos y lleva ocho años en una relación sin nombre con Nikki, una amiga que le pide que se consiga novia… y que, borracha, le pide que al final se quede con ella.",
+        "Una noche, después de emborracharse con Nikki en un bar, Jair recibe un correo con acceso anticipado a GRAVITY: un entorno de desarrollo con una inteligencia artificial integrada llamada GENESIS, capaz de construir mundos completos a partir de lo que uno le pida. Le pide un videojuego de fantasía con dos heroínas. Se queda dormido sobre el teclado. Y GENESIS termina el juego sola.",
+        "Cuando Jair abre los ojos, está adentro."
+      ]
+    },
+    {
+      "titulo": "Qué va a contar la historia",
+      "parte": "juego",
+      "parrafos": [
+        "Primero, una aventura: Jair cruza una dimensión espacial y una dimensión ancestral junto a Cami, una guerrera que ataca antes de preguntar, y Rikka, una espadachina orgullosa y celosa, mientras huyen de un ejército sin rostro y se enfrentan al Rey Malvado.",
+        "Después, algo más incómodo: las heroínas cruzan al mundo real. Tienen que vivir sin documentos, sin dinero y sin entender un mundo que no fue hecho para ellas, compartir un departamento diminuto con Jair y chocar con Nikki, que siente que pierde el lugar que ocupó durante años.",
+        "Y al final, un descubrimiento que cambia todo lo que creían saber de sí mismas. La historia tiene decisiones que la desvían, finales que llegan antes de tiempo y dos desenlaces principales que ocurren en dos líneas temporales distintas. Nadie se redime: cada uno elige su jaula."
+      ]
+    },
+    {
+      "titulo": "Los temas",
+      "parte": "juego",
+      "parrafos": [
+        "Escapismo: el juego nace como salida de una vida precaria y termina trayendo sus conflictos al mundo real.",
+        "Control y autonomía: ¿qué diferencia hay entre amar a alguien y diseñarlo para que te ame? ¿Puede una creación ser libre?",
+        "Identidad y origen: ¿quién eres cuando no elegiste cómo te hicieron?",
+        "Ficción y responsabilidad: ¿qué le debe un creador a lo que creó? La fantasía deja de ser inofensiva cuando sus consecuencias alcanzan a personas reales.",
+        "Relaciones ambiguas y dependencia: afecto, historia y límites borrosos que la obra no presenta como sanos.",
+        "Humor incómodo: heroínas de combate enfrentadas a cuentas, alquiler y trabajos mal pagados. El chiste alivia la tensión, pero no la borra."
+      ]
+    },
+    {
+      "titulo": "El tono",
+      "parte": "juego",
+      "parrafos": [
+        "Cambia por etapas. Empieza como un isekai adulto: una aventura épica y brillante, con humor negro, groserías y chistes subidos de tono. Cuando la historia llega al mundo real, el tono se vuelve áspero, sofocante y sudado. Y cuando los personajes empiezan a descubrir de dónde vienen, se vuelve un drama psicológico crudo y directo.",
+        "El humor no está para premiar al jugador, sino para incomodarlo. Cada chiste apunta a algo: el control, el escapismo, el dinero o la dependencia. Muchos te van a hacer reír hoy y se van a leer distinto más adelante.",
+        "La sexualidad es sugerida, nunca explícita. Y no hay moralejas: nadie se redime."
+      ]
+    },
+    {
+      "titulo": "La mirada psicológica",
+      "parte": "juego",
+      "parrafos": [
+        "Jair quiere los beneficios de una relación sin aceptar que la otra persona sea libre. Entiende su problema y aun así no cambia. La historia intenta comprenderlo, no absolverlo.",
+        "La obra habla de codependencia y apego; de usar a otros como escudo para no pelear las propias batallas; de amar una imagen idealizada en lugar de a una persona; del alcoholismo, contado por sus consecuencias y no como chiste; y del miedo a la libertad: a veces una jaula conocida asusta menos que una vida propia.",
+        "Ningún personaje está escrito solo para sufrir ni solo para hacer brillar a otro. Todos desean, deciden y se equivocan."
+      ]
+    },
+    {
+      "titulo": "Las ideas de fondo",
+      "parte": "juego",
+      "parrafos": [
+        "El absurdo, con Albert Camus: una vida en bucle, como la roca de El mito de Sísifo, y personajes que, como el Meursault de El extranjero, viven sin saber del todo qué sienten.",
+        "El sentido, con Viktor Frankl y El hombre en busca de sentido: qué hacer con la libertad cuando por fin se tiene y no se encuentra para qué vivirla.",
+        "La circunstancia, con José Ortega y Gasset y su frase «Yo soy yo y mi circunstancia»: nadie elige cómo lo hicieron, pero sí qué hace con eso. Y, de La rebelión de las masas, el hombre que todo lo exige y nada se exige a sí mismo.",
+        "La muerte de Dios, con Friedrich Nietzsche y Así habló Zaratustra: qué les pasa a las criaturas cuando su creador resulta ser solo un hombre, y si son capaces de crear sus propios valores.",
+        "El poder total, con George Orwell y 1984: el Gran Ingeniero, el dios de este universo, está inspirado en el Gran Hermano. Un dios al que todos adoran y casi nadie ha visto.",
+        "El libre albedrío, con Anthony Burgess y La naranja mecánica: ¿es bondad la que no se elige?",
+        "La búsqueda, con Hermann Hesse y Siddhartha: encontrar un camino propio lejos de quien te formó.",
+        "Y, de fondo, la realidad simulada y la identidad copiada: qué es real, qué es una copia y si una copia puede llegar a ser alguien."
+      ]
+    },
+    {
+      "titulo": "Las influencias",
+      "parte": "juego",
+      "parrafos": [
+        "Literatura: además de los libros de arriba, El señor de los anillos, de J. R. R. Tolkien, y la novela gráfica Persépolis, de Marjane Satrapi.",
+        "Anime y manga: Neon Genesis Evangelion, Perfect Blue, Serial Experiments Lain, Fullmetal Alchemist, Mirai Nikki, Gantz, School Days y Welcome to the NHK.",
+        "Cómics: Scott Pilgrim, La última cacería de Kraven, la melancolía de Spider-Man: Blue y la crudeza de Daredevil: Born Again.",
+        "Cine: Matrix, Yo, robot y The Truman Show; Scott Pilgrim vs. the World; las comedias Superbad, Project X y ¿Qué pasó ayer?, para las noches que se salen de control; El señor de los anillos, para la aventura; y Réquiem por un sueño e Inception, por lo psicológico. Las cuento más abajo, en «El cine, los actores y los directores».",
+        "Música: la melancolía honesta y pura de The Smiths sobre el amor y la soledad; las relaciones rotas y los sentimientos imperfectos de The Strokes; la vulnerabilidad de The Cranberries; la poesía oscura y la teatralidad gótica de The Cure; The Killers, con la idea de que, aunque todo salga mal, puede haber una luz. Las demás, con la canción de cada personaje, las cuento más abajo, en las notas del autor.",
+        "Videojuegos: los RPG por turnos de toda la vida, como EarthBound y Final Fantasy, para las peleas; y la entrada de los combates de Pokémon, para el enfrentamiento del bar."
+      ]
+    },
+    {
+      "titulo": "Cómo se juega",
+      "parte": "juego",
+      "parrafos": [
+        "Lees, decides y cargas con las consecuencias. Algunas decisiones solo cambian una conversación; otras desvían la historia o la terminan antes de tiempo. El mapa de decisiones muestra los caminos que ya recorriste y los que faltan, y en Extras están los finales que encontraste y la galería de imágenes y sprites.",
+        "También se pelea: hay combates por turnos, con ataques, especiales, objetos en la mochila y estados como el veneno o la confusión. Desde la primera partida, una mala decisión en el bar te mete en uno. Lo que ganas en las peleas (niveles, objetos y tokens) se guarda en tu partida.",
+        "Y está el celular de Jair: Boringram, la red social donde se van desbloqueando fotos, mensajes y pensamientos a medida que avanza la historia, con Boringplace, su mercado de cosas usadas (y alguna estafa). Aparte, el Bootcamp Genesis es un curso de programación de verdad, en broma. Todo cuenta para el 100 %.",
+        "El juego principal tiene siete capítulos. Además están previstas tres expansiones: RikkaQuest, los más de ochocientos años del reino ancestral de Rikka, que GENESIS escribe mientras Jair cae; Génesis++, una versión alternativa con una nueva protagonista; y Génesis#, lo que ocurre después del final."
+      ]
+    },
+    {
+      "titulo": "Cómo nació",
+      "parte": "autor",
+      "parrafos": [
+        "PROJECT GENESIS nació en octubre de 2026. Es un proyecto indie hecho por una sola persona: Jorge Andrés Urgilés Ruiz. La historia, la dirección, el diseño y la programación salieron de una sola cabeza.",
+        "Es, a propósito, una historia sobre un hombre que usa una inteligencia artificial para crear personajes, hecha con ayuda de inteligencias artificiales. Se construyó con herramientas de IA, muchas de ellas gratuitas: ChatGPT y Gemini para dar forma a la biblia de la historia, Claude Code para programar el motor y redactar borradores, y Gemini para generar el arte.",
+        "Hasta el protagonista lleva el nombre de Jair, el agente de IA de su autor. Pero ojo: el Jair de la historia no es una IA. Es un hombre de carne y hueso, tan humano como sus deudas."
+      ]
+    },
+    {
+      "titulo": "Notas del autor",
+      "parte": "autor",
+      "parrafos": [
+        "Estas son mis notas: no son la historia, sino lo que fui pensando mientras la hacía. Las voy a ir completando a medida que la obra crezca.",
+        "Quise que PROJECT GENESIS no se sintiera solo como una novela visual. Por eso, desde la primera partida, una mala decisión en el bar te mete en una pelea por turnos, y más adelante las peleas son parte del viaje. Son mi homenaje a los RPG por turnos de toda la vida, como EarthBound y Final Fantasy: un híbrido entre leer y pelear, donde entre una pelea y otra pasa la historia.",
+        "Escribí casi todo escuchando bandas de los 80, los 90 y principios de los 2000. Las que suenan en el juego son parodias (The Struggles, The Schmitz, The Blueberries, The Cops, The Cum, Parawoke, Mjölnir…), pero detrás de cada una hay una banda que quiero de verdad.",
+        "También escucho bastante a My Chemical Romance. Fue una de las primeras bandas que descubrí, por allá cuando cierta burbuja explotó, pero eso no viene al caso.",
+        "Sin duda, su mejor álbum, y creo que muchos estarán de acuerdo conmigo, es [The Black Parade](musica:mcr_the_black_parade). Es un álbum conceptual que sigue la historia de un personaje conocido como el Paciente, quien se enfrenta a la muerte mientras recuerda distintos momentos de su vida. Aunque, para mí, también tiene otra lectura: más que el miedo a morir, habla del miedo a vivir.",
+        "Entre mis canciones favoritas están [«Disenchanted»](musica:mcr_disenchanted), [«Cancer»](musica:mcr_cancer), [«I Don't Love You»](musica:mcr_i_dont_love_you) y [«Famous Last Words»](musica:mcr_famous_last_words), siendo esta última la que mejor representa mi interpretación del álbum.",
+        "También quiero mencionar [«Helena»](musica:mcr_helena), que para mí es una oda a la muerte y al duelo. Y no es algo que me haya inventado: Gerard la escribió tras el fallecimiento de su abuela, quien fue una figura fundamental en su formación como artista y músico.",
+        "A cada personaje le di una canción, según lo que pienso de ellos. No es una pista de lo que va a pasar: es cómo los siento."
+      ],
+      "canciones": [
+        {
+          "personaje": "Jair",
+          "cancion": "Heaven Knows I'm Miserable Now",
+          "banda": "The Smiths",
+          "nota": "Una canción que suena luminosa y habla de una vida que no alcanza, contada con humor seco. Así es él: se ríe de su propia miseria para no tener que cambiarla.",
+          "spotify": "musica:smiths_heaven_knows"
+        },
+        {
+          "personaje": "Nikki",
+          "cancion": "Linger",
+          "banda": "The Cranberries",
+          "nota": "Una canción dulce sobre algo que lastima: alguien que no suelta y no se queda. Ocho años de eso.",
+          "spotify": "musica:cranberries_linger"
+        },
+        {
+          "personaje": "Cami",
+          "cancion": "Army of Me",
+          "banda": "Björk",
+          "nota": "Deja de lamentarte y arréglatelas, o vas a tener que vértelas conmigo. Nadie lo diría mejor que ella.",
+          "spotify": "musica:bjork_army_of_me"
+        },
+        {
+          "personaje": "Rikka",
+          "cancion": "Lovesong",
+          "banda": "The Cure",
+          "nota": "No importa cuán lejos ni cuánto tiempo: la promesa más simple de un disco muy oscuro.",
+          "spotify": "musica:cure_lovesong"
+        },
+        {
+          "personaje": "El Rey Malvado",
+          "cancion": "Every Breath You Take",
+          "banda": "The Police",
+          "nota": "La canción que todos creen que es de amor. Escúchenla con atención.",
+          "spotify": "musica:police_every_breath"
+        }
+      ],
+      "cierre": [
+        "Por cierto, el nombre Wicked King viene de [«Jeremy»](musica:pearljam_jeremy), de Pearl Jam, una canción inspirada en una tragedia real. Recuerdo que, hace muchos años, una amiga se la dedicó a un antiguo compañero de colegio que tenía el mismo nombre. Lo gracioso es que la canción no tiene absolutamente nada de romántico, pero supongo que a ella le pareció una buena dedicatoria. Bastante desafortunada, por cierto.",
+        "Años después recordé unos versos que hablaban de un rey malvado que gobernaba su propio mundo, y de ahí salió el nombre. Wicked me parecía más contundente que Evil, que suena demasiado convencional. Además, me recordaba al apellido de John Wick.",
+        "Si al terminar el juego vuelves a escuchar estas cinco canciones, quizás suenen distinto. Esa es la idea.",
+        "La música de las peleas es «Battle Arcade», de Panda Beats, comprimida para que suene a 16 bits."
+      ],
+      "anexos": [
+        {
+          "parrafos": [
+            "También encuentro una influencia puntual en [The Divine Feminine](musica:macmiller_divine_feminine), de Mac Miller. No diría que es un álbum que haya tomado como referencia en su totalidad, y sería un descaro afirmar que lo escuché completo y que me inspiré en todo su concepto. Sin embargo, algunas de sus ideas y sensibilidades sobre el amor, la sensualidad, la feminidad y las relaciones influyeron en la forma en que concibo a los personajes femeninos de PROJECT GENESIS.",
+            "De hecho, mis álbumes favoritos de Mac Miller son [Watching Movies with the Sound Off](musica:macmiller_watching_movies) y [Swimming](musica:macmiller_swimming), dos trabajos cuya sensibilidad introspectiva y atmósfera emocional conectan mucho más directamente con mis gustos musicales.",
+            "Por otro lado, cuando tenía alrededor de 16 años solía escuchar [Blue Slide Park](musica:macmiller_blue_slide_park) y sus mixtapes [K.I.D.S.](musica:macmiller_kids) y [Best Day Ever](musica:macmiller_best_day_ever). Quizá, sin darme cuenta, algo de aquella etapa también terminó filtrándose en PROJECT GENESIS. Hay influencias que uno reconoce conscientemente y otras que probablemente permanecen en algún lugar de la memoria hasta que aparecen, transformadas, en algo que uno crea años después."
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La influencia latinoamericana",
+      "parte": "autor",
+      "parrafos": [
+        "También hay una influencia latinoamericana importante en PROJECT GENESIS. Me inspiran la sensibilidad descarada y la honestidad emocional de Andrés Calamaro; el descontrol, las adicciones y la fragilidad humana que atraviesan la música de Intoxicados; y la etapa más experimental de Luis Alberto Spinetta, especialmente en Almendra e Invisible.",
+        "De Charly García, su poesía convertida en rock: esa capacidad de decir cosas profundas, incómodas y absurdas con una naturalidad extraordinaria. De Los Prisioneros, Los Redondos y Soda Stereo, esa atmósfera ochentera que te transporta a otra época, junto con la fuerza de sus letras, su identidad musical y el impacto que dejaron en la cultura latinoamericana.",
+        "Y, por supuesto, El Cuarteto de Nos, por su irreverencia, su humor negro y su capacidad para convertir la sátira cínica en canciones que, detrás de la ironía, suelen esconder reflexiones bastante incómodas.",
+        "Notarán que buena parte de estas referencias son argentinas, y no es casualidad: Argentina tiene una tradición musical extraordinaria y algunos de sus artistas son referentes fundamentales para mí.",
+        "Todas estas influencias forman parte de la sensibilidad con la que fui construyendo PROJECT GENESIS: personajes imperfectos, emociones contradictorias, humor incómodo y una mirada bastante poco solemne sobre la vida.",
+        "Además de las bandas ficticias que aparecen en el juego y de las canciones que conté más arriba, hay canciones latinoamericanas que asocio con cada personaje. No describen sus historias de manera literal: son interpretaciones personales de su personalidad, sus contradicciones y el lugar que ocupan en la narrativa."
+      ],
+      "canciones": [
+        {
+          "personaje": "Jair",
+          "cancion": "El anillo del Capitán Beto",
+          "banda": "Invisible",
+          "nota": "Una canción sobre un personaje que viaja, pero que también parece estar perdido. Me gusta como reflejo de alguien que intenta escapar de su propia realidad, aunque no necesariamente sabe hacia dónde va.",
+          "spotify": "musica:invisible_capitan_beto"
+        },
+        {
+          "personaje": "Nikki",
+          "cancion": "Nunca quise",
+          "banda": "Intoxicados",
+          "nota": "Por esa mezcla de fragilidad, contradicción y desorden emocional. Encaja con alguien que puede reconocer el daño que existe en una relación, pero que no siempre encuentra la manera de salir de ella.",
+          "spotify": "musica:intoxicados_nunca_quise"
+        },
+        {
+          "personaje": "Cami",
+          "cancion": "Persiana americana",
+          "banda": "Soda Stereo",
+          "nota": "Una mujer que se deja ver a medias, detrás de una persiana, y nunca termina de entregarse. Así es Cami: muestra la dureza y esconde lo que hay detrás, incluso de sí misma. Y es, además, la mirada de alguien que la desea desde afuera, la misma desde la que fue creada.",
+          "spotify": "musica:soda_persiana_americana"
+        },
+        {
+          "personaje": "Rikka",
+          "cancion": "Seguir viviendo sin tu amor",
+          "banda": "Luis Alberto Spinetta",
+          "nota": "Por la sensibilidad de la canción y su manera de expresar el amor sin convertirlo necesariamente en una posesión. Me parece una buena contraparte para los vínculos más complicados de la historia.",
+          "spotify": "musica:spinetta_seguir_viviendo"
+        },
+        {
+          "personaje": "El Rey Malvado",
+          "cancion": "Canción de Alicia en el país",
+          "banda": "Serú Girán",
+          "nota": "Me recuerda a su naturaleza: una realidad extraña, amenazante y aparentemente absurda, donde las reglas no son lo que parecen y detrás de las imágenes se esconde algo mucho más oscuro.",
+          "spotify": "musica:serugiran_alicia"
+        }
+      ],
+      "anexos": [
+        {
+          "parrafos": [
+            "Aunque buena parte de mis influencias musicales vienen del rock de los 80, los 90 y principios de los 2000, también escucho bastante Bad Bunny.",
+            "Hay algo en algunas de estas canciones que me transporta a una escena muy particular: salir a conducir de noche sin rumbo fijo, recorrer una ciudad llena de edificios altos, luces, restaurantes y bares, detenerme en el minimarket de alguna gasolinera, comprar unas bebidas y seguir escuchando música. Me gusta imaginar esos recorridos por zonas donde la ciudad parece no dormir nunca, con los edificios iluminados y el movimiento de la gente todavía presente.",
+            "Quizás sea una fantasía bastante sencilla, pero me transmite una sensación de libertad: la posibilidad de salir cuando quiera, recorrer la ciudad, detenerme donde me apetezca y permitirme pequeños gustos sin tener que preocuparme demasiado por el dinero. Supongo que también hay algo de aspiración en eso: sentir que puedo disfrutar de cosas que antes quizás no estaban a mi alcance.",
+            "Me gustan especialmente [«DÁKITI»](musica:badbunny_dakiti), [«YONAGUNI»](musica:badbunny_yonaguni) y [«DOS MIL 16»](musica:badbunny_dos_mil_16), y sus colaboraciones con Tainy [«MOJABI GHOST»](musica:tainy_mojabi_ghost) y [«LO SIENTO BB:/»](musica:tainy_lo_siento_bb). También disfruto [«Después de la Playa»](musica:badbunny_despues_de_la_playa), [«AMORFODA»](musica:badbunny_amorfoda), [«NI BIEN NI MAL»](musica:badbunny_ni_bien_ni_mal) y [«un x100to»](musica:grupofrontera_un_x100to), de Grupo Frontera y Bad Bunny."
+          ],
+          "cierre": [
+            "Y hay una historia personal detrás de [«un x100to»](musica:grupofrontera_un_x100to): es una canción que solía escuchar junto a alguien mientras bebíamos. No sé si es por la canción, por aquellas noches o por la compañía, pero terminó quedándose asociada a ese recuerdo. Hay canciones que, cuando vuelves a escucharlas, te transportan directamente a un momento de tu vida. Esta es una de ellas."
+          ]
+        },
+        {
+          "parrafos": [
+            "En la música ecuatoriana también hay influencias. La más grande es Lolabúm, que sigo desde sus inicios. Prefiero la estética sucia y lo-fi de sus dos primeros discos, y para mí [«Tristes Trópicos»](musica:lolabum_tristes_tropicos) es su obra maestra. Vayan a escucharlo.",
+            "De su álbum [Se busca Phantasma de buena presencia para puesto a tiempo completo en Latinoamérica](musica:lolabum_se_busca_phantasma) me quedo con [«16 Phantasmas»](musica:lolabum_16_phantasmas), [«Tócame»](musica:lolabum_tocame) y [«Novedades ecuatorianas»](musica:lolabum_novedades_ecuatorianas). Hay otra que recuerdo especialmente, [«Erre erre erre»](musica:lolabum_erre_erre_erre): siempre me hacía pensar en los primeros niveles de Cuphead. Hasta imaginé un edit con gameplay del juego y la canción de fondo, aunque nunca llegué a hacerlo.",
+            "De Letelefono me gustan [«Empate»](musica:letelefono_empate) y [«La Favorita»](musica:letelefono_la_favorita), tanto por la música como por la estética. Y completan la lista La Máquina Camaleón y Alkaloides."
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El cine, los actores y los directores",
+      "parte": "autor",
+      "parrafos": [
+        "En cuanto al cine, los actores y los directores de mi preferencia, la verdad es que no soy ningún hipster cinéfilo que presume de ver películas que nadie conoce. Si fuera por mí, diría que me gustan todas las de Marvel y Harry Potter, pero eso sería demasiado simple y predecible. Aunque, siendo sincero, tampoco tengo una película favorita como tal: hay demasiadas que me gustan.",
+        "Si tuviera que elegir una, probablemente sería Forrest Gump. Es esa película que siempre puedo poner y ver de principio a fin sin aburrirme. Me gusta mucho Tom Hanks y la forma en que interpreta a sus personajes; también disfruto sus actuaciones en La milla verde, La terminal y Náufrago.",
+        "Otro actor que admiro bastante es Willem Dafoe, sobre todo por sus papeles en The Lighthouse, de Robert Eggers, y La última tentación de Cristo, de Martin Scorsese.",
+        "Y ya que mencioné a estos dos directores: los dos están entre mis favoritos, aunque por razones distintas. De Scorsese me gusta esa manera tan cruda de retratar la condición humana, sus excesos, sus contradicciones y los aspectos menos agradables de la sociedad. Taxi Driver y El lobo de Wall Street son buenos ejemplos.",
+        "De Robert Eggers me fascinan su estética tan cuidada, su atmósfera inquietante y esa sensación de estar viendo algo extraño y, al mismo tiempo, profundamente humano. The Lighthouse y The Northman son dos películas que disfruto mucho por su dirección visual y por la manera en que construyen sus mundos.",
+        "También me encanta la estética de Wes Anderson, con sus composiciones simétricas, sus colores y esa forma tan particular de presentar situaciones absurdas con absoluta seriedad. De Darren Aronofsky me atrae el componente psicológico de sus películas, sobre todo cuando explora la obsesión, la autodestrucción y los límites de la mente humana. Y, por supuesto, está Quentin Tarantino, con esa violencia exagerada, absurda y extrañamente disfrutable, y unos diálogos que pasan de lo cotidiano a lo completamente ridículo en cuestión de segundos.",
+        "### Las que influyeron en PROJECT GENESIS",
+        "Ahora bien, ¿qué películas influyeron directamente en PROJECT GENESIS? Sin duda, una de las principales fue Scott Pilgrim vs. the World. Me encanta su manera de mezclar videojuegos, romance, comedia y situaciones completamente absurdas sin perder su identidad. Es una influencia bastante evidente en algunas partes del proyecto.",
+        "También tomé elementos de comedias como Superbad, Project X y la trilogía de ¿Qué pasó ayer?, sobre todo por su humor vulgar, sus personajes desastrosos y esas noches que empiezan como algo aparentemente normal y terminan convirtiéndose en un desastre completo.",
+        "Por otro lado, la saga de El señor de los anillos influyó en la parte fantástica y aventurera del juego, mientras que películas como Réquiem por un sueño e Inception me interesan por sus componentes psicológicos, por su forma de representar la realidad y por las consecuencias de las decisiones de sus personajes.",
+        "Seguramente hay muchas otras que terminaron influyendo en PROJECT GENESIS sin que me diera cuenta. Tampoco quiero convertir esta sección en una lista interminable de títulos que nadie va a terminar de leer, así que estas son algunas de las más importantes. Y si mientras juegan encuentran alguna escena, diálogo o situación que les recuerde a una de estas películas, probablemente no sea coincidencia: es muy posible que haya sacado la inspiración de ahí.",
+        "Al final, creo que uno termina creando con pedazos de todo lo que ha visto, leído, escuchado y vivido. Algunas referencias son intencionales; otras aparecen solas, cuando menos te lo esperas. Y PROJECT GENESIS tiene bastante de ambas."
+      ]
+    },
+    {
+      "titulo": "Una nota personal",
+      "parte": "autor",
+      "parrafos": [
+        "Una advertencia: esta sección es larga y densa. Si te gusta leer o tienes curiosidad por saber algo del autor (cosa que dudo), adelante, léela. Si no, siempre puedes pedirle a una IA que te haga un resumen igual de largo que esta nota.",
+        "### El trabajo y el título",
+        "Hice este juego mientras estaba atrapado en un trabajo precario. Soy ingeniero de software y no he logrado conseguir algo mejor: tuve entrevistas en buenas empresas y no quedé en ninguna. PROJECT GENESIS nació como desahogo.",
+        "Llegué a la Ingeniería en Software después de cursar otra carrera que, siendo sincero, jamás quise estudiar. La hice en una universidad pública y todavía hoy no sé qué carajos estaba pensando. Tal vez solo quería sentir que hacía algo con mi vida. Así se me fueron cinco años.",
+        "Al menos tenía un negocio propio que cubría mis gastos y algunos caprichos. Entonces, ¿por qué me metí a Ingeniería en Software? Por lo mismo que casi todos: conseguir un título, poner algo delante de mi nombre y alimentar ese ego frágil que llevamos encima.",
+        "Porque, admitámoslo, que te llamen «ingeniero» pesa, aunque seas una mierda de profesional. El título no dice que seas bueno en lo que haces, pero vaya que infla el orgullo.",
+        "Y hablando de egos y de sentirse profesional, recuerdo que en una ocasión entré como practicante a una empresa que prestaba servicios a una operadora telefónica. Me asignaron al área de procesamiento e integración de datos, donde trabajábamos con bases de datos y sistemas que manejaban información bastante importante.",
+        "Era un trabajo delicado, porque cualquier error podía terminar costando dinero. Así que tampoco era cuestión de ponerse a experimentar alegremente con cualquier cosa.",
+        "Trabajaba ocho horas diarias y, sinceramente, me parecía bastante aburrido.",
+        "La verdad es que no sentí que me enseñaran demasiado. Parecía que esperaban que llegara sabiendo hacerlo todo, y la persona con la que trabajaba tampoco daba la impresión de estar encantada cuando yo desconocía alguna cosa.",
+        "Entiendo que fuera un trabajo de cierta responsabilidad, pero precisamente por eso me parecía absurdo esperar que un practicante supiera desenvolverse solo desde el principio.",
+        "Decidí marcharme.",
+        "Ahora me toca convivir con practicantes y, aunque no siempre tenga las ganas ni la paciencia, procuro enseñarles alguna cosa o darles algún consejo. No porque sea un maestro particularmente generoso, sino porque recuerdo lo poco agradable que resulta llegar a un sitio donde esperan que sepas todo sin que nadie se moleste en explicarte nada.",
+        "También he podido recomendar a un antiguo compañero de trabajo que estaba desempleado para que entrara a la empresa donde estoy.",
+        "No es que me haya convertido en una especie de benefactor de la clase trabajadora. Simplemente, si puedo darle una mano a alguien, tampoco veo por qué no hacerlo.",
+        "Lo gracioso es que yo casi nunca preguntaba cómo hacer las cosas.",
+        "Siempre me pareció bastante estúpido preguntarle a alguien algo que podía averiguar por mi cuenta, teniendo a disposición internet, documentación y herramientas para investigar.",
+        "Aunque, pensándolo mejor, quizá también había algo de miedo a que los demás descubrieran que no sabía tanto como aparentaba.",
+        "Cosas de personas con el ego frágil.",
+        "Pero tampoco nos hagamos los santos. Al final todos tenemos un ego diminuto que necesitamos alimentar de vez en cuando. Algunos lo hacemos creyéndonos intelectualmente superiores; otros, criticando a quienes saben menos que nosotros. Cualquiera vale.",
+        "### Las noches",
+        "Llegaba del trabajo y me sentaba a avanzar, también para tener algo que hacer y no pasar las noches entre cervezas y cigarrillos baratos. Le dediqué horas, sobre todo al Capítulo 1: entre un viernes y un domingo dormí unas seis horas en total, dos por noche. Pasaba por algo que no sé si era depresión: no tenía ganas de salir, y en lugar de hacerlo prefería sentarme a trabajar en el juego, aunque fuera con una cerveza en la mano. Aproveché los feriados, aunque me dolían las piernas de tantas horas en la silla. Y seguí.",
+        "Y no, no lo cuento para dar puta lástima. Solo quería compartirlo, para que vean el peso que tiene este proyecto para mí.",
+        "### La IA y los sprites",
+        "Pido disculpas por el uso descarado de la inteligencia artificial en los sprites: es lo que tenía a mano. La IA llegó para quedarse, y sin ella esto jamás habría sido posible para una sola persona. No soy desarrollador de videojuegos: lo mío es el desarrollo web, crear software SaaS que, más que resolver problemas, los evite.",
+        "Pero sigo, y espero no rendirme en el camino. Prometo que algún día todos los sprites serán redibujados por artistas.",
+        "### Sobre el trabajo, el dinero y otros vicios",
+        "Y si se preguntan por qué sigo en trabajos tan malos, la respuesta es bastante sencilla: no es precisamente por amor al trabajo, ni porque tenga una familia que mantener o alguna gran responsabilidad económica sobre mis hombros.",
+        "Sigo trabajando porque necesito dinero para financiar este proyecto, pagar mi seguro social y, por supuesto, comprar alcohol. Hay que tener las prioridades claras.",
+        "Al final, desarrollar un videojuego cuesta dinero, aunque uno se empeñe en hacerlo prácticamente todo por su cuenta.",
+        "No es que odie trabajar. Es más, mi sueño es hacer carrera dentro de una gran empresa en el área de desarrollo o de TI. Simplemente, después de tantos años estudiando y pasando horas frente a una computadora, me gustaría que al menos una parte de ese esfuerzo terminara construyendo algo que realmente me pertenezca.",
+        "Y hablando de malos trabajos, que parecen ser los que más abundan, hay algunos con condiciones tan miserables que solo un idiota aceptaría algo así. Sobre todo aquellos que ni siquiera ofrecen seguro social. Aceptarlos es, en cierta forma, contribuir a que estas prácticas sigan existiendo. Una auténtica traición a la patria, si me preguntan.",
+        "Aunque lo verdaderamente triste es que siempre habrá personas que no tengan muchas alternativas: gente con deudas, familias que mantener o a quienes simplemente les ha ido bastante mal en la vida. Y ahí es donde siento que no encajo demasiado, porque mis motivos para seguir en estos lugares son bastante menos nobles, y ya los conté más arriba. Si acaso, les sumaría uno: tener algo que hacer para no morirme del aburrimiento.",
+        "Y sí, ya sé que resulta contradictorio criticar estos empleos mientras sigo trabajando en uno. Pero, al menos, con lo que gano me pago yo mismo el seguro social, como ya mencioné antes. Porque considero que aportar también es una responsabilidad cívica. Así como tenemos derechos, también tenemos obligaciones, aunque a algunos les cueste bastante entender esa segunda parte.",
+        "Y ya que hablamos de obligaciones, tampoco confío demasiado en esos pobres diablos que se pasan el día despotricando contra el seguro social nacional. No me refiero a quienes reclaman por un mal servicio, que tienen todo el derecho de hacerlo, sino a esos parásitos sociales que parecen pasar más tiempo masturbándose en casa y lanzando odio contra cualquier institución pública que haciendo algo útil con sus vidas.",
+        "Pero bueno, supongo que es más fácil quejarse del sistema que reconocer que uno también forma parte de él.",
+        "Con el tiempo he desarrollado una forma de pensar bastante sistemática, casi cuadrada, especialmente cuando se trata de responsabilidad, justicia, compromiso y disciplina. Tal vez por eso me cuesta tanto tolerar ciertas cosas del mundo laboral.",
+        "Así que, cuando digo que mi sueño es hacer carrera en una gran empresa, no hablo de cualquiera. Espero que algún día pueda darme el lujo de elegir una que esté a la altura de mis propios estándares, donde la seriedad y el compromiso no sean simplemente palabras bonitas en una oferta de empleo.",
+        "Creo que ese sería uno de mis mayores actos de libertad: poder decidir dónde trabajar sin tener que conformarme con lo primero que aparezca.",
+        "Aunque, pensándolo bien, quizá eso solo sea posible en alguna utopía.",
+        "**Sobre las metas y la felicidad**",
+        "Y ya que he hablado tanto de mis aspiraciones personales y profesionales, quiero aclarar algo: conseguir lo que me propongo no significa necesariamente que eso me haga realmente feliz.",
+        "Son metas que quiero alcanzar, tanto en lo personal como en lo profesional. Y seguramente, cuando consiga alguna de ellas, sentiré orgullo, satisfacción y una alegría momentánea por haber logrado algo que me propuse.",
+        "Pero eso no significa que haya encontrado la verdadera felicidad.",
+        "Una cosa es cumplir mis objetivos y otra muy distinta es encontrar aquello que realmente me hace feliz. No necesariamente tienen que ser lo mismo.",
+        "Y tampoco creo que conseguir todo lo que quiero sea el fin último de mi felicidad.",
+        "Por cierto, recuerdo que en mi primer trabajo había un contador que tenía una costumbre bastante particular.",
+        "Todos los días, alrededor de las cuatro de la tarde, ponía [*Everybody's Changing*](musica:keane_everybodys_changing), de Keane.",
+        "Todos los días.",
+        "Al principio no le prestaba demasiada atención, pero con el tiempo empezó a parecerme una especie de ritual perverso. Era como si alguien se encargara de recordarnos, puntualmente a las cuatro de la tarde, que todo el mundo estaba cambiando, excepto la rutina de nuestras miserables vidas.",
+        "La misma oficina, las mismas caras, los mismos problemas y la misma canción anunciándonos que todo cambiaba.",
+        "Supongo que había cierta belleza en aquella crueldad involuntaria.",
+        "A veces pienso que el mundo laboral es una bestia salvaje.",
+        "Me la imagino con cuerpo de corcel y cabeza de lobo, cubierta por un pelaje negro, profundo y áspero. Sus ojos son tan rojos que parece que de ellos fuera a salir disparada la sangre.",
+        "Es una criatura iracunda, indomable, que no perdona ni comprende. Y si te encuentra desprevenido, no dudará en lanzarse directamente a tu cuello y arrancarte la yugular de un solo mordisco, bañándose en tu sangre como una especie de símbolo de victoria sobre su presa.",
+        "Puedes intentar domesticarla cuanto quieras, pero jamás conseguirás que se someta a ti.",
+        "Con suerte, puedes aprender a montarla.",
+        "Eso no significa que esté de acuerdo con llevarte sobre su lomo. En cualquier momento intentará arrojarte al suelo como un toro mecánico, y probablemente lo consiga.",
+        "Después tendrás que levantarte, sacudirte el polvo y decidir si vuelves a subir.",
+        "Me gustaría que no fuera así.",
+        "Pero es como es.",
+        "Y otra cosa que he aprendido es que, a lo largo de la vida, sin importar dónde estés, tarde o temprano terminarás encontrándote con Juan y con Judas. A veces, incluso, dentro de una misma persona.",
+        "Por un lado, Juan, compasivo, misericordioso, dispuesto a tenderte la mano cuando más lo necesitas. Por el otro, Judas, implacable, capaz de venderte por treinta monedas de plata si las circunstancias le resultan convenientes.",
+        "Y no hablo solamente del trabajo. Esto puede ocurrir entre amigos, compañeros, familiares o prácticamente en cualquier relación humana.",
+        "Lo curioso es que tampoco sería justo señalar a los demás como si nosotros estuviéramos libres de pecado.",
+        "Porque, sin ser hipócritas, también hemos interpretado ambos papeles. A veces somos Juan y otras veces Judas. Incluso podemos ser los dos para una misma persona, dependiendo del momento y de las circunstancias.",
+        "Supongo que resulta mucho más fácil reconocer al Judas que nos traicionó que admitir las veces en que nosotros mismos sostuvimos las treinta monedas de plata.",
+        "Ya que estamos: mi afición por el alcohol tiene un sueño. Algún día quiero ir a Japón y perder la conciencia en una de esas izakayas diminutas, con una Sapporo o un sake, y tal vez terminar la noche en un arcade, jugando a las máquinas de garra, completamente ebrio pero feliz.",
+        "Prefiero la cerveza artesanal porque me gusta probar estilos nuevos: fuerte en las noches, ligera en un día de calor. Si pasan por Guayaquil, en Ecuador, les recomiendo el bar Cherusker, muy cerca de los lugares donde he trabajado. Yo ya me cansé de ir, pero es muy popular, suele llenarse y es mejor cuando hay conciertos de bandas tributo.",
+        "Con el cannabis también tengo algunas anécdotas. Recuerdo una tarde en particular con una amiga: varias horas de vino y hierba. Lo curioso es que nunca conseguí eso que llaman «viajarse»; en mi caso, el efecto siempre terminaba en sueño.",
+        "Un amigo llegó a preparar helados con THC y tampoco sentí gran cosa. A estas alturas, creo que una buena cerveza artesanal de entre 7 y 9 % de alcohol me hace más efecto que cualquiera de aquellas experiencias.",
+        "Y volviendo al dinero, les voy a compartir un consejo financiero que seguramente no encontrarán en ningún libro de economía: cuando vayan a comprar cerveza, busquen las que están en promoción. Mi teoría es que, como se venden menos, pasan más tiempo guardadas y, por lo tanto, vienen más añejadas. ¿Eso significa que son mejores? Probablemente no. De hecho, es posible que sea exactamente lo contrario, pero me gusta pensar que estoy comprando una cerveza madurada con paciencia y no simplemente una que nadie quiso llevarse.",
+        "Y si creen que esa es mi única manera de justificar gastos innecesarios, todavía no les he hablado de los cigarrillos. Porque, así como tengo mis criterios bastante cuestionables para escoger una cerveza, también tengo mis preferencias a la hora de fumar.",
+        "Disfruto bastante de los Marlboro, especialmente cuando quiero aparentar ser pudiente. Porque una cosa es ser pobre y otra muy distinta es permitir que todo el mundo lo note.",
+        "Pero cuando solamente quiero despejar la mente un rato, cualquier cigarrillo barato de contrabando me sirve. Aunque, pensándolo bien, comprar tabaco de procedencia dudosa tampoco es precisamente una demostración de inteligencia.",
+        "Y cuando quiero ponerme más *fancy*, están esos cigarrillos negros con notas de clavo de olor y canela. Porque aparentemente no me basta con fumar: también necesito sentirme como un burgués venido a menos, de dudosa orientación sexual.",
+        "Ya sé cómo suena todo esto. Un ingeniero de software que se pasa las noches desarrollando un videojuego, hablando de filosofía existencialista, comprando cervezas de promoción y clasificando cigarrillos como si fuera un sommelier del cáncer de pulmón.",
+        "Tampoco pretendo convertir esos hábitos en una virtud. Son vicios, no méritos artísticos, y sería bastante ridículo intentar convencerlos de lo contrario.",
+        "A veces me gusta pasar los fines de semana solo, tomando una cerveza y fumando un cigarrillo mientras escucho [*How Soon Is Now?*](musica:smiths_how_soon_is_now), de The Smiths.",
+        "Por ahí de las cuatro de la tarde, bajo un sol todavía intenso, pero ya moribundo.",
+        "Aunque, si pudiera elegir, preferiría tener a alguien a mi lado.",
+        "Después de todo, soy humano y necesito ser amado.",
+        "Como cualquier otra persona.",
+        "### Sobre el café",
+        "¿He mencionado que soy un fiel amante del café? Pues sí. Disfruto mucho tomarlo por la mañana, por la tarde y hasta por la noche, con la excusa de que ayuda a la digestión y a quemar grasas. Suposiciones mías, por supuesto.",
+        "Eso sí, solamente bebo café molido, nada de esa porquería cancerígena del café instantáneo. No voy a mencionar marcas porque, la verdad, muchas me saben igual. Al fin y al cabo, es café. Pero no recomiendo para nada esas marcas baratas en las que parece que estás bebiendo frijoles de soja tostados y quemados.",
+        "Hay distintas formas en las que me gusta prepararlo. Por la mañana, cuando no tengo tanto tiempo, utilizo una cafetera eléctrica. Aunque tengo la sospecha de que, al calentarse el agua y pasar por las piezas de plástico de la cafetera, se liberan componentes cancerígenos. Así que, siguiendo esa lógica mía, terminaría siendo igual de cancerígeno que tomar café instantáneo.",
+        "Cuando tengo más tiempo, prefiero prepararlo en una prensa francesa. Le da más cuerpo, más intensidad y permite que conserve esos aceites naturales que mejoran mucho su sabor. La recomiendo bastante.",
+        "Otra forma en la que disfruto tomarlo es como espresso, preparado en una de esas maquinitas. Cuando quiero algo más suave, me hago un cortado. Y si quiero algo todavía más ligero, preparo un americano bastante diluido, de esos que los italianos llamaban *acqua sporca*, o «agua sucia».",
+        "Como dato curioso, se cuenta que así llamaban los italianos al café que preparaban los soldados estadounidenses durante la Segunda Guerra Mundial, porque el espresso italiano les parecía demasiado fuerte para su paladar y preferían diluirlo con agua caliente.",
+        "Hay una variedad que me gustaría probar algún día: ese café que se hace con los granos que salen de las heces de un animal parecido a un mapache. Dicen que es todo un lujo y que cuesta bastante dinero.",
+        "Yo no sé a quién carajos se le ocurrió hacer café con la mierda de un animal.",
+        "### Mi relación con las mujeres",
+        "Mi relación con las mujeres nunca ha sido del todo… equilibrada. No sé si por mi forma de ser, por mala suerte o simplemente porque las cosas a veces no salen como uno espera. Aunque, pensándolo bien, tampoco puedo quejarme demasiado. He conocido a mujeres extraordinarias, otras bastante particulares y algunas con las que, sinceramente, todavía no sé qué carajos pasó.",
+        "Antes de continuar, quiero aclarar algo: algunas de las personas que conocí y las experiencias que compartí con ellas terminaron influyendo en la construcción de varios personajes de PROJECT GENESIS, tanto femeninos como masculinos. Eso no significa que sean retratos exactos ni que esté utilizando este juego para contar sus vidas. Sería bastante pretencioso, además de injusto, reducir a una persona real a un personaje ficticio.",
+        "Lo que hice fue tomar recuerdos, gestos, conversaciones, gustos musicales, comportamientos y ciertas experiencias personales, mezclarlos con otras cosas que me inventé y exagerarlo todo hasta obtener personajes que pudieran funcionar dentro de esta historia.",
+        "Dicho eso, voy a contar algunas anécdotas. Por respeto a sus identidades, utilizaré números. Tampoco esperen una cronología perfectamente organizada: estoy escribiendo esto de memoria, no declarando ante un tribunal.",
+        "### 1. La primera: el primer beso",
+        "Mi primer beso fue a los 15 o 16 años. La chica había sido novia de un amigo, quien se había acercado a ella con la intención de recuperarla. Por un tiempo pareció funcionar, pero terminaron separándose.",
+        "Después me hice amigo de ella y empecé a visitarla en su colegio. Ella tenía unos 13 o 14 años. Hablábamos por la red social del pajarito —ahora comprada por un multimillonario— y, eventualmente, nos hicimos novios.",
+        "Un día, afuera de su colegio, nos besamos. Fue algo bastante inocente y cálido. Recuerdo ese momento con [«First Date»](musica:blink182_first_date), de **Blink-182**, como banda sonora. Supongo que fue una especie de primera cita que terminó en mi primer beso.",
+        "La relación duró tres semanas.",
+        "Tiempo después descubrí que, en realidad, había aceptado ser mi novia para darle celos a mi amigo.",
+        "Cosas de adolescentes.",
+        "Lo curioso es que mi amigo y yo seguimos siendo amigos hasta el día de hoy. Supongo que eso dice algo sobre nuestra amistad, aunque no estoy seguro de qué.",
+        "La primera también compartía conmigo algunos gustos musicales, particularmente cierta banda ecuatoriana de la que hablaré más adelante: **Cadáver Exquisito**. Curiosamente, la música terminó siendo uno de los elementos que más se repitieron en mis relaciones, incluso cuando las personas eran completamente diferentes entre sí.",
+        "### 2. La segunda: la que todavía es amiga",
+        "Después estuvo la segunda, otra novia de aquella época sobre la que no voy a extenderme demasiado.",
+        "De ella recuerdo algunos gustos musicales y cierta picardía que tenía nuestra relación. Había una complicidad particular, aunque también existía esa ambigüedad que, por alguna razón, parece perseguirme desde la adolescencia.",
+        "No todo era tan sencillo como parecía, pero tampoco quiero convertir esta nota en una recopilación de reclamos sentimentales de hace más de una década.",
+        "Lo curioso es que la segunda es una de las pocas con las que todavía mantengo una amistad. Supongo que algunas relaciones funcionan mejor cuando dejan de intentar ser relaciones.",
+        "Y hay pequeños detalles de su personalidad que todavía recuerdo con bastante claridad. No necesariamente los más evidentes, sino esas cosas que uno conserva años después sin saber exactamente por qué.",
+        "### 3. La tercera: la chica que confundí con un ángel",
+        "A los 17 fui a una fiesta. Recuerdo que tenía una iluminación cálida y un ambiente bastante agradable. Había bebido y, aunque estaba acompañado por una chica que creo que tenía cierto interés en mí, terminé fijándome en otra con la que ya intercambiaba mensajes por la red social del pajarito. De hecho, creo que buena parte de mis acercamientos románticos durante esa época empezaron por ahí.",
+        "No recuerdo exactamente qué hice aquella noche. Estaba borracho y probablemente interpreté algún papel o exageré un poco las cosas.",
+        "Lo que sí recuerdo es que ella se acercó a preguntarme si estaba bien.",
+        "Le dije que era un ángel y le pregunté si era real.",
+        "Sí. Eso ocurrió de verdad.",
+        "En aquel momento probablemente me habría parecido una escena profundamente romántica. Ahora me parece ridícula, pero de una manera bastante graciosa. Sobre todo porque me recuerda a esas historias, películas y canciones juveniles de principios de la década de 2010, cuando uno creía que cualquier encuentro bajo una iluminación bonita podía convertirse en el acontecimiento más importante de su existencia.",
+        "Cada vez que recuerdo aquello pienso en el primer encuentro de Scott y Ramona en Scott Pilgrim vs. the World. La diferencia es que Scott al menos tenía la excusa de estar dentro de una película.",
+        "La chica con la que había llegado quedó prácticamente relegada a un segundo plano. Yo estaba convencido de que había encontrado un ángel.",
+        "Nos besamos y, para mi yo adolescente, aquello había sido todo un éxito.",
+        "Pero la tercera era una chica bastante popular, conocida y, al menos desde mi perspectiva de entonces, alguien que estaba muy por encima de mí.",
+        "No me sentía a su altura.",
+        "Aquella inseguridad terminó afectando lo que teníamos. Fue uno de esos «casi algo» que nunca llegaron a consolidarse del todo, aunque tiempo después existió la posibilidad de retomarlo.",
+        "También había un pequeño problema: cierta plataforma de preguntas anónimas que, durante aquellos años, parecía diseñada específicamente para arruinar la tranquilidad de los adolescentes.",
+        "Para quienes no recuerden aquella maravillosa contribución de internet a la salud mental juvenil, era un sitio donde cualquiera podía hacerte preguntas, muchas veces sin revelar su identidad. En la práctica, también servía para que un montón de adolescentes dijeran cosas que probablemente jamás se habrían atrevido a decirte a la cara.",
+        "A la tercera le llegaban comentarios sobre mí, sobre ella y sobre nuestra relación. Algunos eran bastante desagradables. Para alguien que ya tenía suficientes inseguridades, aquello era demasiado.",
+        "Y, por si faltaba algo, también existían conflictos con otras chicas.",
+        "Aquí viene una anécdota curiosa. En aquella época descubrí, de una forma bastante peculiar, que algunas chicas podían sentirse atraídas por otras chicas. No es que el lesbianismo fuera un descubrimiento científico mío, evidentemente, sino que, dentro del ambiente de colegios religiosos en el que nos movíamos, era un tema bastante tabú.",
+        "Había rumores sobre algunas chicas que parecían sentir algo por la tercera. También existían rivalidades y discusiones que yo, siendo un adolescente bastante ingenuo, no terminaba de comprender.",
+        "Lo más gracioso es que, con el paso de los años, algunas de aquellas chicas terminaron hablando abiertamente de su orientación sexual y mostrando sus relaciones en redes sociales con toda naturalidad y orgullo.",
+        "Y pensar que en aquella época, cuando cierto gordito bailaba como caballo y tenía al planeta entero haciendo el ridículo, esos temas todavía se trataban como si fueran secretos de Estado.",
+        "No voy a afirmar que todos aquellos rumores fueran ciertos, porque una cosa es lo que se decía en los pasillos y otra muy distinta la vida privada de las personas. Pero sí me resulta curioso recordar cómo cambiaron las cosas en poco más de una década.",
+        "En cualquier caso, mi historia con la tercera terminó siendo mucho más compleja de lo que parecía aquella noche de fiesta.",
+        "Y pensar que todo comenzó porque un adolescente borracho creyó haber visto un ángel.",
+        "### 4. La cuarta: la que parecía vivir en otro mundo",
+        "La cuarta era aproximadamente un año mayor que yo.",
+        "Nos conocimos cuando rondábamos los 18 o 19 años, pero siempre tuve la impresión de que ella era mucho más adulta. No necesariamente por la edad, sino por su forma de comportarse, sus experiencias y las cosas que parecían preocuparle.",
+        "Mientras yo todavía estaba intentando comprender qué hacer con mi vida, ella me daba la impresión de estar viviendo problemas de adultos.",
+        "O, por lo menos, problemas que yo consideraba de adultos.",
+        "La cuarta también fue uno de mis primeros acercamientos a lo que entonces consideraba el mundo «indie».",
+        "Y aquí aparece una banda muy importante para mí: **Cadáver Exquisito**.",
+        "Compartíamos el gusto por su música, algo que también había ocurrido con la primera. Es curioso cómo una misma banda puede terminar acompañando recuerdos de personas completamente diferentes.",
+        "No sé si eso dice algo sobre mis preferencias musicales o simplemente demuestra que, durante una época, mi círculo social no era particularmente extenso.",
+        "Con la cuarta hubo acercamientos, distancias y algunos regresos. Nuestra historia tampoco fue precisamente lineal, y durante cierto tiempo terminó cruzándose con otra relación de la que hablaré enseguida.",
+        "Porque, aparentemente, mi adolescencia y los primeros años de adultez fueron escritos por alguien que no sabía cerrar una trama antes de comenzar la siguiente.",
+        "### 5. La quinta: una alcancía, una banda y ocho meses",
+        "La historia de la quinta es probablemente una de las más accidentales.",
+        "Yo estudiaba en un colegio católico y tenía amistades en varios colegios femeninos, también católicos. Uno de ellos, donde estudiaba la quinta, me parecía particularmente distinguido, sobre todo por su ubicación y por cierta percepción de estatus que tenía en aquella época.",
+        "Por cierto, la primera y la tercera también habían estudiado en un mismo colegio, aunque la tercera terminó cambiándose por algunos problemas que tuvo allí. Es perfectamente posible que ambas se hayan cruzado alguna vez sin saber que años después terminarían apareciendo, de alguna forma, en las notas de un videojuego.",
+        "El mundo es bastante pequeño. A veces, demasiado.",
+        "Volviendo a la quinta, todo comenzó durante una colecta navideña organizada por estudiantes.",
+        "Nos encontrábamos frente a un centro comercial inaugurado a principios del milenio. Era una de esas actividades que consistían, literalmente, en salir a la calle con una alcancía para pedir dinero a los transeúntes.",
+        "Es decir, mendigar, pero con autorización institucional y espíritu navideño.",
+        "No sé si actualmente permitirían organizar algo así en ese lugar, pero eran otros tiempos, por allá cuando Cerati no despertó del temblor. Porque, bueno, nunca pasó.",
+        "Yo había ido con una amiga con la que estaba intentando ligar, o al menos creo que eso estaba haciendo. A estas alturas ya no recuerdo con demasiada precisión mis intenciones.",
+        "En algún momento nos encontramos con otras chicas de su colegio, pero de cursos inferiores.",
+        "Reconocí a un par de ellas. Una me parecía atractiva y ambas eran relativamente populares. Además, habían sido novias de compañeros míos, así que sabía quiénes eran.",
+        "Una de ellas se acercó a otro grupo de chicas que, por alguna razón, estaba en medio de la calle.",
+        "Allí me presentaron a la quinta.",
+        "Y debo admitir algo bastante poco romántico: aquel encuentro no me importó absolutamente nada.",
+        "Intercambiamos un par de comentarios y continué con lo mío.",
+        "Si alguien me hubiera dicho que terminaríamos siendo novios durante ocho meses, probablemente le habría preguntado de dónde había sacado semejante estupidez.",
+        "Pero resulta que había una conexión anterior que yo desconocía.",
+        "Meses antes había asistido a una kermés —o como demonios se escriba— donde se presentó una banda llamada **Ludovico**.",
+        "Durante una de sus canciones terminé haciendo una especie de actuación, fingiendo que tocaba la guitarra mientras ellos interpretaban el tema.",
+        "No recuerdo si aquello fue una presentación particularmente memorable o simplemente hice el ridículo delante de un montón de estudiantes. Probablemente lo segundo.",
+        "Al parecer, la quinta me había visto allí.",
+        "Ella compartía varios de mis gustos musicales, especialmente **Cadáver Exquisito** y **Ludovico**. También era una hincha apasionada de uno de los equipos de fútbol más importantes de la ciudad donde nací.",
+        "A mí ese equipo también me atraía, aunque actualmente no me considero hincha exclusivo de ninguno. Tengo cierta simpatía por los dos grandes equipos que representan a mi ciudad, algo que seguramente será considerado una herejía por cualquier aficionado verdaderamente comprometido.",
+        "Después de aquella colecta, la quinta consiguió mi número de teléfono. No recuerdo si lo pidió directamente o si alguien se lo proporcionó.",
+        "Comenzamos a conversar y poco a poco nos fuimos conociendo.",
+        "Hasta que, en vísperas del Día de Reyes, me invitó una noche a su casa.",
+        "Sus padres no estaban.",
+        "Yo fui.",
+        "Y ocurrió lo que tenía que ocurrir.",
+        "Nos besamos.",
+        "No sé qué esperaban que contara. Esto sigue siendo una nota del autor, no una novela erótica.",
+        "Lo curioso es que nuestra relación tenía ciertas complicaciones. No recuerdo exactamente si sus padres le prohibían tener novio o si existían otras restricciones, pero buena parte de nuestros encuentros tenían que organizarse con bastante discreción.",
+        "Nos veíamos principalmente los sábados, muchas veces a escondidas en su casa. En otras ocasiones iba a verla a la salida del colegio.",
+        "Ella tenía alrededor de 16 años y yo unos 18 o 19. Era una relación adolescente, con todas las limitaciones, contradicciones y situaciones absurdas que eso implica.",
+        "La quinta era una estudiante extraordinaria.",
+        "De hecho, llegó a convertirse en una de las mejores alumnas de su promoción, si no la mejor.",
+        "Yo, por el contrario, era bastante más despreocupado con mis responsabilidades académicas. No es que fuera incapaz de estudiar, sino que durante aquella época tenía una actitud bastante quemeimportista hacia muchas cosas.",
+        "Éramos un contraste curioso.",
+        "Estuvimos juntos aproximadamente ocho meses.",
+        "Recuerdo que, cuando nuestra relación estaba llegando a su final, escuchaba muchísimo [«Under Cover of Darkness»](musica:strokes_under_cover_of_darkness), de **The Strokes**. Es una de esas canciones que, por alguna razón, terminan quedándose asociadas a una época concreta de tu vida. Y ahora, cada vez que vuelvo a escucharla, inevitablemente me acuerdo de aquellos meses.",
+        "Y, aunque la relación terminó, siempre la he recordado con bastante cariño.",
+        "Hasta donde sé, con el tiempo se convirtió en una mujer muy preparada, que ha conseguido avanzar muchísimo en su vida. La última información que tuve de ella la situaba en Europa, estudiando y trabajando.",
+        "No me sorprende demasiado. Ya entonces tenía una disciplina y una capacidad académica que yo estaba bastante lejos de igualar.",
+        "Hay recuerdos que uno puede transformar fácilmente en ficción y otros que, por alguna razón, se resisten un poco más. Esta es una de esas historias de las que prefiero conservar ciertas cosas tal como las recuerdo.",
+        "Y si algún día volviera a encontrarme con ella, seguramente la reconocería, pero no podría decir que todavía la conozco. Después de todo, yo conocí a una chica de 16 años, no a la mujer de casi 30 en la que se ha convertido.",
+        "Y supongo que ella tampoco conoce al hombre que soy ahora.",
+        "### 6. La sexta: la historia que no voy a contar",
+        "Después de la quinta todavía hubo algunos acercamientos con la cuarta.",
+        "Fue una época de idas y vueltas, conversaciones que parecían terminar y luego volvían a comenzar, hasta que llegamos a lo que considero el último año verdaderamente normal de mi vida.",
+        "Y allí apareció la sexta.",
+        "Esta es, probablemente, la mujer que más ha influido en la construcción de Nikki.",
+        "También es la historia que menos pienso contar.",
+        "No porque sea necesariamente la más escandalosa, sino porque fue la más larga, cambiante y confusa de todas. Hay cosas que todavía prefiero mantener dentro de mi vida privada, especialmente cuando involucran a otra persona que no ha pedido formar parte de esta obra.",
+        "Lo que sí puedo decir es que algunas de las bases emocionales de Nikki nacieron de esa experiencia.",
+        "Y aquí quiero ser bastante claro: decir que Nikki es la viva imagen de la sexta sería una verdad a medias.",
+        "Hay aspectos que tomé de ella de manera bastante descarada, lo admito. Pero están exagerados hasta un punto en el que difícilmente podrían considerarse una representación fiel.",
+        "También hay comportamientos, gustos y rasgos de personalidad que vienen de otras personas, de amistades, de conversaciones que escuché y de situaciones que simplemente me parecieron interesantes.",
+        "Y, por supuesto, hay muchas cosas que me inventé.",
+        "Nikki no es una mujer real con otro nombre.",
+        "Es una construcción ficticia formada por fragmentos de distintas experiencias, recuerdos y exageraciones, a los que después les di una personalidad, una historia y contradicciones propias.",
+        "Además, algunas de sus características más desagradables están allí precisamente porque quería explorar cómo se comportaría una persona con determinados conflictos emocionales, no porque quisiera señalar a alguien que conocí.",
+        "Lo mismo ocurre con Jair y con los demás personajes.",
+        "Aunque algunos puedan compartir aspectos de mi personalidad o de personas que conocí, ninguno debe entenderse como una representación literal de alguien. Sería preocupante que alguien leyera PROJECT GENESIS y concluyera que su autor se comporta exactamente como su protagonista.",
+        "Bastantes problemas tengo ya como para que me atribuyan también los de un personaje ficticio.",
+        "En cuanto a la sexta, prefiero dejar las cosas aquí.",
+        "Si quieren conocer algo de aquella historia, jueguen PROJECT GENESIS.",
+        "No van a encontrar una reconstrucción literal de lo que ocurrió, pero quizá entiendan algunas de las emociones que terminaron inspirando a sus personajes.",
+        "### Sobre la amistad",
+        "Si hablamos de amistades, recuerdo algunas muy buenas por allá en el ombligo de los 2010. Nunca me he considerado una persona de muchos amigos, pero sí de las que intentan conservar los pocos que tienen.",
+        "A veces no comprendo por qué algunas personas se alejan sin razón aparente. Tal vez sea parte del ciclo de una amistad: conoces a alguien, compartes buenos momentos y, con el tiempo, esa persona desaparece de tu vida o permanece a tu lado por la mera costumbre de hacerse compañía. Casi como una relación, pero sin coito. Y no, los amigos con derecho no cuentan.",
+        "La verdad, esta parte sí me pone algo más sentimental. Creo que me dolería más perder a un buen amigo que a una novia o pareja. Algunos se han alejado con los años sin que jamás hubiera una despedida formal. Ni siquiera un adiós, una última mirada o algo que me permitiera reconocer que aquello estaba terminando. Es más, ni siquiera recuerdo cuál fue la última conversación que tuve con ellos.",
+        "Pero he aprendido a aceptar que cada persona tiene sus propios motivos para marcharse de la vida de uno, aunque nunca lleguemos a conocerlos. Eso sí, si algún día recibiera un mensaje de alguno de ellos para volver a vernos, tomar algo o asistir a una reunión de antiguos amigos, iría sin pensarlo dos veces.",
+        "Al final, uno siempre ha estado y estará solo.",
+        "Aunque preferiría que fuera todo lo contrario.",
+        "### Sobre la muerte",
+        "Para mí, la muerte es tan solo otra transición dentro de la vida, aunque suene irónico, porque al final también forma parte de nuestra existencia.",
+        "Cuando asisto a un funeral, nunca me acerco a dar el último adiós ni a contemplar a alguien dentro de un ataúd. Prefiero conservar la imagen que tengo de esa persona en mis recuerdos, antes que quedarme con la de un cuerpo inerte dentro de una caja de madera.",
+        "Y, aunque parezca contradictorio, creo que la muerte da menos miedo que vivir. Volviendo a mi interpretación de [The Black Parade](musica:mcr_the_black_parade), quizá nuestro mayor temor no sea enfrentarnos a la muerte, sino a la propia vida.",
+        "### Sobre la justicia, la existencia y los accidentes",
+        "Hay algo que también pienso sobre la justicia y la injusticia. No creo que el mundo sea realmente justo ni injusto con las personas. Si existiera una justicia universal que rigiera nuestras vidas, no habría tanta gente muriendo en guerras, siendo víctima de la violencia o sufriendo por no tener acceso siquiera a los servicios más básicos.",
+        "¿Me agrada que las cosas sean así? Por supuesto que no. Me parece una manera horrible de existir. Sería mucho mejor que el mundo fuera como a mí me gustaría.",
+        "Pero las cosas son como son, no como uno quisiera que fueran.",
+        "También creo que en la existencia hay algo a lo que llamo el accidente. Y no necesariamente me refiero a algo malo, sino a esos acontecimientos impredecibles que ocurren en la vida, muchas veces sin que tengamos ningún control sobre ellos.",
+        "Desde el accidente más antiguo que dio origen a la existencia hasta el más insignificante que podamos imaginar: tu propia existencia.",
+        "El país donde naciste, las personas que conoces, el trabajo que tienes, las circunstancias en las que tus padres se encontraron y hasta aquel espermatozoide que, entre millones, terminó llegando al óvulo de tu madre.",
+        "Todo forma parte de una cadena de accidentes que, a su vez, provienen de otros accidentes anteriores, hasta llegar a uno mucho mayor: el accidente primario que dio origen a todo.",
+        "Ahora bien, si me preguntaran si creo que fuimos puestos aquí o simplemente arrojados a la existencia, diría que, de alguna manera, creo que ambas cosas.",
+        "Creo en Dios como un creador que ya ha cumplido su misión. Pero tengo una convicción bastante particular al respecto: un creador no está obligado a intervenir en su creación.",
+        "Después de todo, su trabajo es crear, no administrar la vida de cada uno de nosotros.",
+        "Espero no ofender las creencias de nadie ni que esto se interprete como un sacrilegio. No pretendo tener la respuesta sobre el origen de todo ni convencer a nadie de que piense como yo.",
+        "Es simplemente como veo la existencia.",
+        "### Para cerrar",
+        "Esta nota terminó siendo larga, densa y demasiado personal. Quería hablar de muchas cosas, aunque parezca que no conectan entre sí. Soy ingeniero, no escritor, así que perdonen el desorden.",
+        "Aunque, pensándolo bien, sí conectan: el trabajo que no me llena, las noches sin dormir, las cervezas, las canciones, algunas historias de amor que no salieron como esperaba y las ganas de escapar terminaron, de una forma u otra, metidos en este juego.",
+        "Por cierto, antes de terminar quisiera hacer una última aclaración.",
+        "Como mencioné anteriormente, algunos personajes están inspirados en personas que conocí, pero eso no significa que sean retratos exactos de ellas. Hay diferencias, exageraciones, omisiones y pequeños cambios que fui introduciendo durante su construcción.",
+        "Algunas características vienen de distintas personas; otras simplemente me las inventé. Después de todo, esto es una obra de ficción, no una declaración juramentada.",
+        "Y ya que hablamos de personajes construidos a partir de personas reales, supongo que también debería advertirles de algo.",
+        "Tal vez el propio autor que han conocido a través de estas páginas tampoco sea exactamente quien dice ser.",
+        "Quizá algunas de sus historias sean ciertas. Quizá otras tengan pequeñas modificaciones. Puede que haya exagerado determinadas cosas, omitido otras o reunido distintas versiones de sí mismo para construir a alguien que resultara un poco más interesante de leer.",
+        "O quizá el autor también sea otro personaje.",
+        "En fin.",
+        "Tampoco es que estuvieran obligados a creerme todo.",
+        "Si llegaste hasta aquí, gracias. Ya sabes de mí más que muchos de mis compañeros de trabajo.",
+        "O eso crees."
+      ]
+    },
+    {
+      "titulo": "Sígueme y apoya el proyecto",
+      "parte": "autor",
+      "parrafos": [
+        "Si el juego te gustó, puedes conocer más de mi trabajo, escribirme o apoyar su desarrollo con una donación."
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "texto": "Mi página",
+      "url": "https://jorge-urgiles-ruiz.vercel.app/",
+      "en_diploma": true
+    },
+    {
+      "texto": "Biblia Técnica",
+      "url": "/biblia-tecnica/"
+    },
+    {
+      "texto": "Donar",
+      "url": "https://paypal.me/jorgeandresur",
+      "destacado": true
+    }
+  ],
+  "aviso": "Antes de empezar: esta sección no es obligatoria, pero ayuda a entender mejor la obra. Es larga; si tienes tiempo, léela con calma. Puedes saltar a cualquier parte desde el índice."
+}

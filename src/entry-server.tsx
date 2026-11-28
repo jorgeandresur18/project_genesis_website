@@ -6,6 +6,8 @@ import { Sitio } from './sitio/Sitio';
 import { cabezaHtml } from './sitio/cabeza';
 import { pares, rutaDe, todasLasRutas, SITIO } from './sitio/rutas';
 import './sitio/registro';
+// En el pre-renderizado, las páginas que el navegador descarga aparte se importan de una vez.
+import './paginas/ConoceMas';
 
 export { cabezaHtml, pares, rutaDe, todasLasRutas, SITIO };
 

@@ -19,7 +19,7 @@ const NAV_PRINCIPAL = [
 ] as const;
 const NAV_MAS = ['boringram', 'autor'] as const;
 const NAV_MOVIL = ['proyecto', 'personajes', 'capturas', 'boringram', 'bootcamp', 'rpg', 'autor', 'apoyar'] as const;
-const DIMENSIONES = ['biblia'] as const;
+const DIMENSIONES = ['biblia', 'conoce'] as const;
 
 interface Props {
   lang: Lang;
@@ -34,7 +34,11 @@ export function Barra({ lang, ruta, activa }: Props) {
   // Un ancla de la portada: en la portada, `#k`; en otra página, la portada del mismo idioma con su ancla.
   const ancla = (k: string) => (enPortada ? `#${k}` : `${inicio(lang)}#${k}`);
   // Las dimensiones tienen su propia página.
-  const dimension = (k: (typeof DIMENSIONES)[number]) => ({ href: rutaPara({ tipo: k }, lang), texto: CAJA[lang].nav });
+  const dimension = (k: (typeof DIMENSIONES)[number]) => ({
+    href: rutaPara({ tipo: k }, lang),
+    texto: k === 'biblia' ? CAJA[lang].nav : t.nav.conoce,
+    icono: k === 'biblia' ? '/marca/tecnico_emblema.webp' : '/marca/icono-256.png',
+  });
 
   const [menu, setMenu] = useState(false);
   // La barra: transparente arriba del todo; al bajar se oscurece y se hace más baja.
@@ -165,7 +169,7 @@ export function Barra({ lang, ruta, activa }: Props) {
             const d = dimension(k);
             return (
               <a key={k} data-k={k} href={d.href} className={`nav-dimension ${clave === k ? 'activo' : ''}`} aria-current={activa === k ? 'page' : undefined}>
-                <img className="nav-tecnico-icono" src="/marca/tecnico_emblema.webp" alt="" /> {d.texto}
+                <img className="nav-tecnico-icono" src={d.icono} alt="" /> {d.texto}
               </a>
             );
           })}
@@ -203,7 +207,7 @@ export function Barra({ lang, ruta, activa }: Props) {
             const d = dimension(k);
             return (
               <a key={k} href={d.href} className={`nav-movil-dimension ${activa === k ? 'activo' : ''}`} aria-current={activa === k ? 'page' : undefined}>
-                <img className="nav-tecnico-icono" src="/marca/tecnico_emblema.webp" alt="" /> {d.texto}
+                <img className="nav-tecnico-icono" src={d.icono} alt="" /> {d.texto}
               </a>
             );
           })}

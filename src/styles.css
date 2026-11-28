@@ -594,3 +594,38 @@ a.biblia-cap-enlace:hover, a.biblia-cap-enlace:focus-visible { border-color: var
   .nav-principal > .nav-p3 { display: none; }
   .nav-mas-menu .mas-p3 { display: flex; }
 }
+
+/* ---------- Conoce más: el texto completo del autor, en una columna de lectura ---------- */
+.about { max-width: 52rem; }
+.about-logo { display: block; width: min(16rem, 60vw); margin: 0 0 1.2rem; filter: drop-shadow(0 0 1.5rem rgba(200, 210, 255, 0.18)); }
+.about-aviso { margin: 0 0 1rem; padding: 0.9rem 1.1rem; border-left: 3px solid var(--plata); border-radius: 0 0.6rem 0.6rem 0; background: var(--caja); color: #c9ccd4; }
+.about-indice { margin: 1.5rem 0 1rem; padding: 1rem 1.2rem; border: 1px solid var(--borde); border-radius: 0.8rem; background: var(--caja); backdrop-filter: blur(6px); }
+.seccion .about-indice-t { margin: 0 0 0.6rem; background: none; color: var(--texto); font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.about-indice-parte + .about-indice-parte { margin-top: 0.8rem; }
+.about-indice-parte > span { display: block; margin-bottom: 0.3rem; color: var(--acento); font: 600 0.75rem Montserrat, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; }
+.about-indice ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.1rem 1rem; margin: 0; padding: 0; list-style: none; }
+.about-indice a { display: block; padding: 0.25rem 0; color: var(--plata); font-size: 0.9rem; text-decoration: none; }
+.about-indice a:hover { color: var(--texto); text-decoration: underline; }
+.about-section { margin-top: clamp(2rem, 5vw, 3rem); scroll-margin-top: 5rem; }
+.seccion .about-parte { margin: clamp(2rem, 5vw, 3rem) 0 0.4rem; color: var(--acento); background: none; font-size: 0.85rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.about-section h3 { margin: 0 0 0.8rem; font: 700 clamp(1.3rem, 3.6vw, 1.7rem) Montserrat, sans-serif; letter-spacing: 0.02em; }
+.about-subtitulo { margin: 1.6rem 0 0.6rem; color: var(--plata); font: 700 1.05rem Montserrat, sans-serif; letter-spacing: 0.03em; }
+.about-section p { margin: 0 0 0.9rem; color: #c9ccd4; font-size: 1.02rem; line-height: 1.7; }
+.about-section strong { color: var(--texto); }
+.about-vinculo { color: #ff9cc2; text-decoration: underline; text-decoration-color: rgba(255, 111, 165, 0.45); text-underline-offset: 0.18em; }
+.about-vinculo:hover { color: #ffc2d8; text-decoration-color: currentColor; }
+.about-cancion { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin: 0 0 0.8rem; padding: 0.8rem 1rem; border: 1px solid var(--borde); border-radius: 0.7rem; background: var(--caja); }
+.about-cancion p { flex: 1 1 22rem; margin: 0; }
+.about-spotify { padding: 0.35rem 0.8rem; border: 1px solid rgba(61, 220, 132, 0.5); border-radius: 999px; color: #8ff0b8; font: 600 0.78rem Montserrat, sans-serif; text-decoration: none; white-space: nowrap; }
+.about-spotify:hover { background: rgba(61, 220, 132, 0.12); }
+.about-arriba { display: inline-block; margin-top: 0.4rem; color: var(--tenue); font-size: 0.82rem; text-decoration: none; }
+.about-arriba:hover { color: var(--texto); }
+.about-links { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: clamp(2.5rem, 6vw, 4rem); }
+.about-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.2rem; border: 1px solid rgba(214, 218, 226, 0.35); border-radius: 999px; color: var(--texto); font: 600 0.85rem Montserrat, sans-serif; text-decoration: none; }
+.about-link:hover { border-color: var(--plata); }
+.about-link-main { border-color: #f2c21b; background: rgba(242, 194, 27, 0.12); color: #ffe27a; }
+.about-link-main img { height: 1.1rem; width: auto; }
+
+/* La dimensión activa (o al pasar el mouse), como el resto de la barra. */
+.nav-principal > a.nav-dimension:hover, .nav-principal > a.nav-dimension.activo { color: var(--texto); }
+.nav-movil a.nav-movil-dimension.activo { color: var(--acento); }
