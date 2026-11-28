@@ -586,7 +586,7 @@ a.biblia-cap-enlace:hover, a.biblia-cap-enlace:focus-visible { border-color: var
 
 /* Barra por prioridad: en anchos intermedios, las secciones de prioridad 2 y 3 pasan de la barra a «Más». */
 .nav-mas-menu .mas-p2, .nav-mas-menu .mas-p3 { display: none; }
-@media (max-width: 1280px) {
+@media (max-width: 1440px) {
   .nav-principal > .nav-p2 { display: none; }
   .nav-mas-menu .mas-p2 { display: flex; }
 }
@@ -629,3 +629,16 @@ a.biblia-cap-enlace:hover, a.biblia-cap-enlace:focus-visible { border-color: var
 /* La dimensión activa (o al pasar el mouse), como el resto de la barra. */
 .nav-principal > a.nav-dimension:hover, .nav-principal > a.nav-dimension.activo { color: var(--texto); }
 .nav-movil a.nav-movil-dimension.activo { color: var(--acento); }
+
+/* ---------- Accesibilidad ---------- */
+/* Un título que es un logo: el h1/h2 envuelve la imagen sin cambiar cómo se ve. */
+.titulo-logo, .seccion h2.titulo-logo { margin: 0; padding: 0; font: inherit; line-height: 0; background: none; color: inherit; }
+/* Saltar al contenido: invisible hasta que se llega con el teclado. */
+.saltar { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: 0.6rem 1rem; border-radius: 0.5rem; background: var(--plata); color: #111; font: 600 0.85rem Montserrat, sans-serif; text-decoration: none; }
+.saltar:focus { top: 1rem; }
+/* El foco del teclado, igual en todo el sitio. */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--plata); outline-offset: 3px; border-radius: 0.3rem; }
+main:focus { outline: none; }
+@media (prefers-reduced-motion: reduce) {
+  .biblia-cap-enlace, a.biblia-cap-enlace:hover, a.biblia-cap-enlace:focus-visible { transition: none; transform: none; }
+}

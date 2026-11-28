@@ -82,11 +82,13 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
 
       <Barra lang={lang} ruta={ruta} activa={activa} />
 
-      <main>
+      <main id="contenido">
         <div>
         {/* Portada */}
         <section id="inicio" className="hero">
-          <img className="hero-logo" src="/marca/logo.webp" alt="PROJECT GENESIS" />
+          <h1 className="titulo-logo">
+            <img className="hero-logo" src="/marca/logo.webp" alt="PROJECT GENESIS" />
+          </h1>
           <p className="hero-generos">{t.hero.generos}</p>
           <p className="hero-tagline">{t.hero.tagline}</p>
           <div className="hero-botones">
@@ -199,7 +201,9 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
         {/* Boringram, en vertical */}
         <section id="boringram" className="seccion seccion-bor">
           <div className="bor-texto">
-            <img className="bor-logo" src="/marca/boringram.webp" alt="Boringram" />
+            <h2 className="titulo-logo">
+              <img className="bor-logo" src="/marca/boringram.webp" alt="Boringram" />
+            </h2>
             {t.boringram.texto.map((p) => (
               <p key={p} className="seccion-texto">
                 {p}
@@ -222,7 +226,9 @@ export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
         <section id="bootcamp" className="seccion">
           <div className="bc">
             <div>
-              <img className="bc-logo" src="/marca/bootcamp_logo.webp" alt="Bootcamp Genesis" />
+              <h2 className="titulo-logo">
+                <img className="bc-logo" src="/marca/bootcamp_logo.webp" alt="Bootcamp Genesis" />
+              </h2>
               {t.bootcamp.texto.map((p) => (
                 <p key={p} className="seccion-texto">
                   {p}

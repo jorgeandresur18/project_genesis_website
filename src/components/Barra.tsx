@@ -122,6 +122,9 @@ export function Barra({ lang, ruta, activa }: Props) {
 
   return (
     <>
+      <a className="saltar" href="#contenido">
+        {lang === 'es' ? 'Saltar al contenido' : 'Skip to content'}
+      </a>
       <header className={`nav ${compacta || menu ? 'compacta' : ''}`}>
         <a href={enPortada ? '#inicio' : inicio(lang)} className="nav-marca" aria-label="PROJECT GENESIS" title="PROJECT GENESIS">
           <img src="/marca/icono-256.png" alt="" />
