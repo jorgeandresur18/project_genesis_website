@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import { TitleBackground } from './components/TitleBackground';
 import { PeleaEnBucle } from './components/PeleaEnBucle';
 import { Sprite, type Hoja } from './components/Sprite';
@@ -6,6 +6,9 @@ import { Tv } from './components/Tv';
 import { CajaBlanca } from './components/CajaBlanca';
 import { CAJA } from './data/caja_blanca';
 import { DEMO, ENLACES, PAYPAL, PERSONAJES, TEXTOS, type Lang } from './data/textos';
+import { Barra, TECNICO } from './components/Barra';
+import { Pie } from './components/Pie';
+import type { Ruta } from './sitio/rutas';
 
 // La animación de reposo de cada uno, recortada de su hoja del juego (public/rpg/<id>.png).
 const RPG: Record<string, Hoja & { frames: number; fps: number }> = {
@@ -25,49 +28,21 @@ const BORINGRAM = ['bor_inicio', 'bor_historia', 'bor_perfil', 'bor_chat'];
 // Lo mismo que el corte de las capturas tomadas en un celular (max-width: 700px).
 const celular = () => window.matchMedia('(max-width: 700px)').matches;
 
-// El enlace de los aspectos técnicos (antes «Caja blanca»).
-const TECNICO = 'aspectos-tecnicos';
-// La barra: a la vista, lo principal; en «Más», el resto. En el celular, todo en el menú ☰.
-const NAV_PRINCIPAL = ['proyecto', 'personajes', 'capturas', 'bootcamp', 'rpg'] as const;
-const NAV_MAS = ['boringram', 'caja', 'autor'] as const;
 // Las secciones en el orden de la página, para saber cuál se está viendo.
 const SECCIONES = ['proyecto', 'personajes', 'capturas', 'boringram', 'bootcamp', 'rpg', 'autor', 'apoyar'];
 
-function idiomaInicial(): Lang {
-  try {
-    const guardado = localStorage.getItem('pg-lang');
-    if (guardado === 'es' || guardado === 'en') return guardado;
-  } catch {
-    /* sin almacenamiento: se usa el del navegador */
-  }
-  return navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en';
-}
-
-export function App() {
-  const [lang, setLang] = useState<Lang>(idiomaInicial);
+export function App({ lang, ruta }: { lang: Lang; ruta: Ruta }) {
   // La captura abierta en grande. `vertical`: las de Boringram, tomadas en un celular (sin versión _cel).
   const [abierta, setAbierta] = useState<{ c: string; alt: string; vertical?: boolean } | null>(null);
-  // El botón para volver arriba aparece cuando ya se bajó más de una pantalla.
-  const [abajo, setAbajo] = useState(false);
-  useEffect(() => {
-    const onScroll = () => setAbajo(window.scrollY > window.innerHeight);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
   const t = TEXTOS[lang];
-  const [menu, setMenu] = useState(false);
   // La advertencia de «El proyecto»: cerrada; se abre sola si se llega desde la línea +18 de la portada.
   const [advertencia, setAdvertencia] = useState(false);
-  // La barra: transparente arriba del todo; al bajar se oscurece y se hace más baja.
-  const [compacta, setCompacta] = useState(false);
   // La sección que se está viendo (la última cuyo comienzo ya pasó el tercio de arriba de la pantalla).
   const [activa, setActiva] = useState<string | null>(null);
   useEffect(() => {
     let cuadro = 0;
     const medir = () => {
       cuadro = 0;
-      setCompacta(window.scrollY > 24);
       let actual: string | null = null;
       for (const id of SECCIONES) {
         const el = document.getElementById(id);
@@ -87,32 +62,12 @@ export function App() {
       cancelAnimationFrame(cuadro);
     };
   }, []);
-  // «Más»: se abre al pasar el mouse o con un clic (y se cierra al elegir, con Escape o al tocar fuera).
-  const [mas, setMas] = useState(false);
-  const masRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    if (!mas) return;
-    const fuera = (e: PointerEvent) => {
-      if (!masRef.current?.contains(e.target as Node)) setMas(false);
-    };
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMas(false);
-    document.addEventListener('pointerdown', fuera);
-    window.addEventListener('keydown', onKey);
-    return () => {
-      document.removeEventListener('pointerdown', fuera);
-      window.removeEventListener('keydown', onKey);
-    };
-  }, [mas]);
-  useEffect(() => {
-    if (!menu) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenu(false);
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [menu]);
   // Aspectos técnicos: una vista aparte, solo desde su enlace en la barra de arriba (no aparece al recorrer la página).
-  const [tecnico, setTecnico] = useState(() => window.location.hash === `#${TECNICO}`);
+  // Empieza cerrada (igual que el HTML pre-renderizado) y se abre en cuanto se lee el ancla.
+  const [tecnico, setTecnico] = useState(false);
   useEffect(() => {
     const onHash = () => setTecnico(window.location.hash === `#${TECNICO}`);
+    onHash();
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
@@ -125,37 +80,6 @@ export function App() {
     const destino = window.location.hash ? document.getElementById(window.location.hash.slice(1)) : null;
     destino?.scrollIntoView();
   }, [tecnico]);
-  // La línea plateada bajo el enlace de la sección que se ve: se desliza de uno a otro.
-  const navRef = useRef<HTMLElement>(null);
-  const clave = tecnico ? 'mas' : activa && (NAV_MAS as readonly string[]).includes(activa) ? 'mas' : activa;
-  const [linea, setLinea] = useState<{ left: number; width: number } | null>(null);
-  useLayoutEffect(() => {
-    const medir = () => {
-      const el = clave ? navRef.current?.querySelector<HTMLElement>(`[data-k="${clave}"]`) : null;
-      const nav = navRef.current;
-      if (!el || !nav) return setLinea(null);
-      const r = el.getBoundingClientRect();
-      setLinea({ left: r.left - nav.getBoundingClientRect().left, width: r.width });
-    };
-    medir();
-    // Otra vez cuando la barra termina de cambiar de alto (al bajar o volver arriba) y cargan las fuentes.
-    const otra = window.setTimeout(medir, 350);
-    document.fonts?.ready.then(medir);
-    window.addEventListener('resize', medir);
-    return () => {
-      window.clearTimeout(otra);
-      window.removeEventListener('resize', medir);
-    };
-  }, [clave, lang, compacta]);
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    try {
-      localStorage.setItem('pg-lang', lang);
-    } catch {
-      /* nada */
-    }
-  }, [lang]);
   useEffect(() => {
     if (abierta === null) return;
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setAbierta(null);
@@ -169,88 +93,7 @@ export function App() {
         <TitleBackground lang={lang} />
       </div>
 
-      <header className={`nav ${compacta || menu ? 'compacta' : ''}`}>
-        <a href="#inicio" className="nav-marca" aria-label="PROJECT GENESIS" title="PROJECT GENESIS">
-          <img src="/marca/icono-256.png" alt="" />
-          <i className="nav-marca-brillo" aria-hidden />
-        </a>
-
-        {/* En la computadora: lo principal a la vista y el resto en «Más». */}
-        <nav className="nav-principal" ref={navRef} aria-label={t.nav.mas}>
-          {NAV_PRINCIPAL.map((k) => (
-            <a key={k} data-k={k} href={`#${k}`} className={clave === k ? 'activo' : undefined}>
-              {t.nav[k]}
-            </a>
-          ))}
-          <div className={`nav-mas ${mas ? 'abierto' : ''}`} ref={masRef}>
-            <button
-              type="button"
-              data-k="mas"
-              className={clave === 'mas' ? 'activo' : undefined}
-              aria-expanded={mas}
-              aria-haspopup="true"
-              onClick={() => setMas((m) => !m)}
-            >
-              {t.nav.mas}
-              <svg viewBox="0 0 10 6" aria-hidden>
-                <path d="M1 1l4 4 4-4" />
-              </svg>
-            </button>
-            <div className="nav-mas-menu" onClick={() => setMas(false)}>
-              {NAV_MAS.map((k) => (
-                <a key={k} href={`#${k === 'caja' ? TECNICO : k}`} className={(k === 'caja' ? tecnico : activa === k) ? 'activo' : undefined}>
-                  {k === 'caja' ? (
-                    <>
-                      <img className="nav-tecnico-icono" src="/marca/tecnico_emblema.webp" alt="" /> {CAJA[lang].nav}
-                    </>
-                  ) : (
-                    t.nav[k]
-                  )}
-                </a>
-              ))}
-            </div>
-          </div>
-          {linea && <span className="nav-linea" style={{ transform: `translateX(${linea.left}px)`, width: linea.width }} aria-hidden />}
-        </nav>
-
-        <div className="nav-acciones">
-          <a className={`nav-jugar ${abajo ? 'visible' : ''}`} href={DEMO} target="_blank" rel="noreferrer" tabIndex={abajo ? 0 : -1}>
-            ▶ {t.nav.jugar}
-          </a>
-          <a className={`nav-apoyar ${!tecnico && activa === 'apoyar' ? 'activo' : ''}`} href="#apoyar">
-            ♥ {t.nav.apoyar}
-          </a>
-          <button type="button" className="nav-idioma" onClick={() => setLang(lang === 'es' ? 'en' : 'es')}>
-            {t.idioma}
-          </button>
-          {/* En el celular los enlaces van en un menú desplegable. */}
-          <button
-            type="button"
-            className={`nav-hamburguesa ${menu ? 'abierto' : ''}`}
-            aria-label={CAJA[lang].menu}
-            aria-expanded={menu}
-            aria-controls="nav-enlaces"
-            onClick={() => setMenu((m) => !m)}
-          >
-            <i />
-            <i />
-            <i />
-          </button>
-        </div>
-
-        {/* El menú del celular: todo, en una lista. */}
-        <nav id="nav-enlaces" className={`nav-movil ${menu ? 'abierto' : ''}`} onClick={() => setMenu(false)} aria-label={CAJA[lang].menu}>
-          {(['proyecto', 'personajes', 'capturas', 'boringram', 'bootcamp', 'rpg', 'caja', 'autor', 'apoyar'] as const).map((k) => (
-            <a key={k} href={`#${k === 'caja' ? TECNICO : k}`} className={(k === 'caja' ? tecnico : !tecnico && activa === k) ? 'activo' : undefined}>
-              {k === 'caja' ? CAJA[lang].nav : t.nav[k]}
-            </a>
-          ))}
-          <a className="boton boton-principal nav-movil-jugar" href={DEMO} target="_blank" rel="noreferrer">
-            ▶ {t.hero.jugar}
-          </a>
-        </nav>
-      </header>
-      {menu && <div className="nav-velo" onClick={() => setMenu(false)} aria-hidden />}
+      <Barra lang={lang} ruta={ruta} activa={tecnico ? null : activa} tecnico={tecnico} />
 
       <main>
         {tecnico && (
@@ -466,7 +309,7 @@ export function App() {
         <section className="seccion tecnico-avance">
           <img className="tecnico-emblema" src="/marca/tecnico_emblema.webp" alt="" />
           <p className="cb-ojo">
-            <span>$</span> git clone project_genesis
+            <span>$</span> npm run dev
           </p>
           <h2>{CAJA[lang].avance.titulo}</h2>
           <p className="seccion-texto">{CAJA[lang].avance.texto}</p>
@@ -519,16 +362,7 @@ export function App() {
         </div>
       </main>
 
-      <footer className="pie">
-        <img src="/marca/logo.webp" alt="PROJECT GENESIS" />
-        <p>
-          © 2026 · {t.pie} · +18
-        </p>
-      </footer>
-
-      <a href="#inicio" className={`arriba ${abajo ? 'visible' : ''}`} aria-label={t.arriba} title={t.arriba} tabIndex={abajo ? 0 : -1}>
-        ↑
-      </a>
+      <Pie lang={lang} arriba="#inicio" />
 
       {abierta !== null && (
         <div className={`visor ${abierta.vertical ? 'visor-vertical' : ''}`} role="dialog" aria-label={abierta.alt} onClick={() => setAbierta(null)}>

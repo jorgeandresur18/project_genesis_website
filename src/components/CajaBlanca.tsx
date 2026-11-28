@@ -344,7 +344,7 @@ export function CajaBlanca({ lang }: { lang: Lang }) {
     <section id="caja" className="seccion caja">
       <img className="tecnico-emblema" src="/marca/tecnico_emblema.webp" alt="" />
       <p className="cb-ojo">
-        <span>$</span> git clone project_genesis
+        <span>$</span> npm run dev
       </p>
       <h2>{t.titulo}</h2>
       <p className="seccion-texto">{t.sub}</p>

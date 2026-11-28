@@ -519,3 +519,9 @@ button.tv-rca { padding: 0; border: none; cursor: pointer; }
   .cb-mapa-mitades { grid-template-columns: 1fr; gap: 1rem; }
   .cb-mapa-mitades svg + svg { border-left: none; padding-left: 0; border-top: 1px solid rgba(214, 218, 226, 0.08); padding-top: 0.8rem; }
 }
+
+/* Páginas propias (Biblia Técnica, Conoce más, 404): la misma identidad de las secciones de la portada. */
+.nav-idioma { display: inline-block; text-decoration: none; }
+.pagina { position: relative; z-index: 1; min-height: 70vh; padding-top: 4.5rem; }
+.pagina-cabeza { padding-bottom: 1.5rem; --mono: 'JetBrains Mono', Consolas, monospace; --verde: #3ddc84; }
+.pagina h1 { margin: 0 0 0.8rem; font: 700 clamp(1.8rem, 5vw, 2.8rem) Montserrat, sans-serif; letter-spacing: 0.02em; text-wrap: balance; }
